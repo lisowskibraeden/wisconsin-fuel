@@ -1,11 +1,11 @@
 {
   "source": "AXXIS",
-  "retrievedAt": "2026-11-28T00:13:32.796Z",
+  "retrievedAt": "2026-12-01T07:15:19.996Z",
   "reports": [
     {
       "id": "291",
       "name": "DUBUQUE, IA",
-      "reportDate": "2026-11-27",
+      "reportDate": "2026-11-30",
       "reportTime": "10:30 AM",
       "prices": {
         "NO2ULS": 3.6971,
@@ -23,7 +23,7 @@
     {
       "id": "335",
       "name": "CHICAGO, IL",
-      "reportDate": "2026-11-27",
+      "reportDate": "2026-11-30",
       "reportTime": "10:30 AM",
       "prices": {
         "NO2ULS": 3.4324,
@@ -35,7 +35,7 @@
     {
       "id": "355",
       "name": "ROCKFORD, IL",
-      "reportDate": "2026-11-27",
+      "reportDate": "2026-11-30",
       "reportTime": "10:30 AM",
       "prices": {
         "NO2ULS": 3.647,
@@ -53,7 +53,7 @@
     {
       "id": "503",
       "name": "DULUTH, MN",
-      "reportDate": "2026-11-27",
+      "reportDate": "2026-11-30",
       "reportTime": "10:30 AM",
       "prices": {
         "NO2ULS": 3.7913,
@@ -71,7 +71,7 @@
     {
       "id": "511",
       "name": "MPLS/ST.PAUL, MN",
-      "reportDate": "2026-11-27",
+      "reportDate": "2026-11-30",
       "reportTime": "10:30 AM",
       "prices": {
         "NO2ULS": 3.7084,
@@ -89,7 +89,7 @@
     {
       "id": "513",
       "name": "ROCHESTER, MN",
-      "reportDate": "2026-11-27",
+      "reportDate": "2026-11-30",
       "reportTime": "10:30 AM",
       "prices": {
         "NO2ULS": 3.6813,
@@ -107,7 +107,7 @@
     {
       "id": "961",
       "name": "CHIPPEWA FALLS, WI",
-      "reportDate": "2026-11-27",
+      "reportDate": "2026-11-30",
       "reportTime": "10:30 AM",
       "prices": {
         "NO2ULS": 3.814,
@@ -124,7 +124,7 @@
     {
       "id": "963",
       "name": "GREEN BAY, WI",
-      "reportDate": "2026-11-27",
+      "reportDate": "2026-11-30",
       "reportTime": "10:30 AM",
       "prices": {
         "NO2ULS": 3.6036,
@@ -140,7 +140,7 @@
     {
       "id": "965",
       "name": "JUNCTION CITY, WI",
-      "reportDate": "2026-11-27",
+      "reportDate": "2026-11-30",
       "reportTime": "10:30 AM",
       "prices": {
         "NO2ULS": 3.6667,
@@ -157,7 +157,7 @@
     {
       "id": "967",
       "name": "MADISON, WI",
-      "reportDate": "2026-11-27",
+      "reportDate": "2026-11-30",
       "reportTime": "10:30 AM",
       "prices": {
         "NO2ULS": 3.5637,
@@ -174,7 +174,7 @@
     {
       "id": "969",
       "name": "MILWAUKEE, WI",
-      "reportDate": "2026-11-27",
+      "reportDate": "2026-11-30",
       "reportTime": "10:30 AM",
       "prices": {
         "NO2ULS": 3.5547,
@@ -184,16 +184,16 @@
         "MDC10": 2.6614,
         "P91C10": 2.897,
         "P93C10": 3.2727,
-        "87RE10": 2.2659,
-        "93RE10": 3.3117,
+        "87RE10": 2.2654,
+        "93RE10": 3.3113,
         "ULC15": 2.1134,
-        "88RE15": 2.1795
+        "88RE15": 2.1782
       }
     },
     {
       "id": "971",
       "name": "SUPERIOR, WI",
-      "reportDate": "2026-11-27",
+      "reportDate": "2026-11-30",
       "reportTime": "10:30 AM",
       "prices": {
         "NO2ULS": 3.7904,
@@ -210,7 +210,7 @@
     {
       "id": "973",
       "name": "WAUPUN, WI",
-      "reportDate": "2026-11-27",
+      "reportDate": "2026-11-30",
       "reportTime": "10:30 AM",
       "prices": {
         "NO2ULS": 3.57,
