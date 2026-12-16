@@ -1,82 +1,82 @@
 AXXIS Software, LLC - Price Services Copyright (c) 2026 by AXXIS Software, LLC
 
-291 DUBUQUE, IA                                                            Date: 12/14/2026 10:30 AM
-                                   Axxis Petroleum Gross Price Report which excludes prompt pay discounts
-Supplier                       NO2ULS  UNL-84  UNL-87  PRM-91   ULC10   MDC10  P91C10  P92C10  P93C10   ULC15 
------------------------------  ------  ------  ------  ------  ------  ------  ------  ------  ------  ------ 
-Contract Average               3.0329  2.3648  2.3936  2.4931  2.1230  2.2211  2.2985  2.2167  2.3737  2.0267
+291 DUBUQUE, IA                                                     Date: 12/15/2026 10:30 AM
+                               Axxis Petroleum Gross Price Report which excludes prompt pay discounts
+Supplier                       NO2ULS  UNL-84  UNL-87  PRM-91   ULC10   MDC10  P91C10  P93C10   ULC15 
+-----------------------------  ------  ------  ------  ------  ------  ------  ------  ------  ------ 
+Contract Average               2.9948  2.3547  2.3709  2.4582  2.1186  2.2261  2.3184  2.3703  2.0279
 
-335 CHICAGO, IL                                        Date: 12/14/2026 10:30 AM
+335 CHICAGO, IL                                        Date: 12/15/2026 10:30 AM
                          Axxis Petroleum Gross Price Report which excludes prompt pay discounts
 Supplier                       NO2ULS  87RE10  93RE10  88RE15 
 -----------------------------  ------  ------  ------  ------ 
-Contract Average               2.8838  2.1327  3.1335  2.0706
+Contract Average               2.8226  2.0497  3.0505  1.9896
 
-355 ROCKFORD, IL                                                           Date: 12/14/2026 10:30 AM
+355 ROCKFORD, IL                                                           Date: 12/15/2026 10:30 AM
                                    Axxis Petroleum Gross Price Report which excludes prompt pay discounts
 Supplier                       NO2ULS  UNL-87  PRM-90  PRM-91   ULC10   MDC10  P91C10  P92C10  P93C10   ULC15 
 -----------------------------  ------  ------  ------  ------  ------  ------  ------  ------  ------  ------ 
-Contract Average               2.9990  2.6843  3.6828  3.6114  2.2177  2.6474  2.9288  2.8078  3.2516  2.0816
+Contract Average               2.9304  2.5793  3.5218  3.5231  2.1259  2.5600  2.8444  2.7308  3.1556  1.9962
 
-503 DULUTH, MN                                                             Date: 12/14/2026 10:30 AM
+503 DULUTH, MN                                                             Date: 12/15/2026 10:30 AM
                                    Axxis Petroleum Gross Price Report which excludes prompt pay discounts
 Supplier                       NO2ULS  UNL-84  UNL-87  PRM-91   ULC10   MDC10  P91C10  P92C10  P93C10   ULC15 
 -----------------------------  ------  ------  ------  ------  ------  ------  ------  ------  ------  ------ 
-Contract Average               3.1478  3.0500  2.6437  2.7611  2.1682  2.2342  2.2962  2.3233  2.3242  2.0550
+Contract Average               3.0996  3.0400  2.5914  2.7528  2.1478  2.2146  2.2694  2.2799  2.3134  2.0514
 
-511 MPLS/ST.PAUL, MN                                                       Date: 12/14/2026 10:30 AM
+511 MPLS/ST.PAUL, MN                                                       Date: 12/15/2026 10:30 AM
                                    Axxis Petroleum Gross Price Report which excludes prompt pay discounts
 Supplier                       NO2ULS  UNL-84  UNL-87  PRM-91   ULC10   MDC10  P91C10  P92C10  P93C10   ULC15 
 -----------------------------  ------  ------  ------  ------  ------  ------  ------  ------  ------  ------ 
-Contract Average               3.0824  2.3547  2.4379  2.6016  2.1219  2.2067  2.2512  2.2942  2.3536  2.0022
+Contract Average               3.0257  2.3503  2.4085  2.5903  2.1138  2.2137  2.2464  2.3048  2.3633  2.0054
 
-513 ROCHESTER, MN                                                          Date: 12/14/2026 10:30 AM
+513 ROCHESTER, MN                                                          Date: 12/15/2026 10:30 AM
                                    Axxis Petroleum Gross Price Report which excludes prompt pay discounts
 Supplier                       NO2ULS  UNL-84  UNL-87  PRM-91   ULC10   MDC10  P91C10  P92C10  P93C10   ULC15 
 -----------------------------  ------  ------  ------  ------  ------  ------  ------  ------  ------  ------ 
-Contract Average               3.0516  2.3303  2.4129  2.6165  2.1026  2.1913  2.2180  2.2706  2.3247  2.0085
+Contract Average               2.9982  2.3249  2.3816  2.5568  2.1001  2.1986  2.2085  2.2771  2.3404  2.0134
 
-961 CHIPPEWA FALLS, WI                                              Date: 12/14/2026 10:30 AM
-                               Axxis Petroleum Gross Price Report which excludes prompt pay discounts
-Supplier                       NO2ULS  UNL-87  PRM-91   ULC10   MDC10  P91C10  P92C10  P93C10   ULC15 
------------------------------  ------  ------  ------  ------  ------  ------  ------  ------  ------ 
-Contract Average               3.1687  2.8650  2.8626  2.1769  2.4452  2.6918  2.7268  2.8265  2.1524
+961 CHIPPEWA FALLS, WI                                       Date: 12/15/2026 10:30 AM
+                            Axxis Petroleum Gross Price Report which excludes prompt pay discounts
+Supplier                       NO2ULS  UNL-87  PRM-91   ULC10   MDC10  P91C10  P93C10   ULC15 
+-----------------------------  ------  ------  ------  ------  ------  ------  ------  ------ 
+Contract Average               3.1094  2.7618  2.8254  2.1667  2.4474  2.6982  2.7122  2.1385
 
-963 GREEN BAY, WI                                            Date: 12/14/2026 10:30 AM
+963 GREEN BAY, WI                                            Date: 12/15/2026 10:30 AM
                             Axxis Petroleum Gross Price Report which excludes prompt pay discounts
 Supplier                       NO2ULS  UNL-87  PRM-90  PRM-91   ULC10   MDC10  P93C10   ULC15 
 -----------------------------  ------  ------  ------  ------  ------  ------  ------  ------ 
-Contract Average               3.0535  2.9529  3.7843  3.6307  2.3333  2.7556  3.2156  2.1812
+Contract Average               2.9942  2.8497  3.7167  3.5357  2.2522  2.6808  3.1308  2.1096
 
-965 JUNCTION CITY, WI                                               Date: 12/14/2026 10:30 AM
+965 JUNCTION CITY, WI                                               Date: 12/15/2026 10:30 AM
                                Axxis Petroleum Gross Price Report which excludes prompt pay discounts
 Supplier                       NO2ULS  UNL-87  PRM-91   ULC10   MDC10  P91C10  P92C10  P93C10   ULC15 
 -----------------------------  ------  ------  ------  ------  ------  ------  ------  ------  ------ 
-Contract Average               3.0156  2.4624  3.5034  2.2468  2.7232  2.8631  2.9919  3.1964  2.1450
+Contract Average               2.9521  2.3770  3.3264  2.1408  2.6541  2.4960  2.5190  3.1034  2.0569
 
-967 MADISON, WI                                                     Date: 12/14/2026 10:30 AM
+967 MADISON, WI                                                     Date: 12/15/2026 10:30 AM
                                Axxis Petroleum Gross Price Report which excludes prompt pay discounts
 Supplier                       NO2ULS  UNL-87  PRM-91   ULC10   MDC10  P91C10  P92C10  P93C10   ULC15 
 -----------------------------  ------  ------  ------  ------  ------  ------  ------  ------  ------ 
-Contract Average               2.9818  2.3465  3.4095  2.1817  2.6140  2.8040  2.8804  3.1259  2.0745
+Contract Average               2.9169  2.2635  3.3090  2.0913  2.5251  2.7208  2.7979  3.0363  1.9998
 
-969 MILWAUKEE, WI                                                                 Date: 12/14/2026 10:30 AM
+969 MILWAUKEE, WI                                                                 Date: 12/15/2026 10:30 AM
                                       Axxis Petroleum Gross Price Report which excludes prompt pay discounts
 Supplier                       NO2ULS  UNL-87  PRM-91   ULC10   MDC10  P91C10  P93C10  87RE10  93RE10   ULC15  88RE15 
 -----------------------------  ------  ------  ------  ------  ------  ------  ------  ------  ------  ------  ------ 
-Contract Average               2.9554  3.1314  3.5248  2.1586  2.5715  2.6320  3.0914  2.1691  3.1313  2.0278  2.0552
+Contract Average               2.8997  3.0575  3.4384  2.0690  2.4814  2.5520  3.0012  2.0809  3.0344  1.9591  1.9680
 
-971 SUPERIOR, WI                                                    Date: 12/14/2026 10:30 AM
+971 SUPERIOR, WI                                                    Date: 12/15/2026 10:30 AM
                                Axxis Petroleum Gross Price Report which excludes prompt pay discounts
 Supplier                       NO2ULS  UNL-87  PRM-91   ULC10   MDC10  P91C10  P92C10  P93C10   ULC15 
 -----------------------------  ------  ------  ------  ------  ------  ------  ------  ------  ------ 
-Contract Average               3.1689  2.6332  2.7900  2.1787  2.2847  2.3806  2.4700  2.3037  2.0725
+Contract Average               3.1095  2.6075  2.8105  2.1635  2.2598  2.3351  2.3853  2.2838  2.0628
 
-973 WAUPUN, WI                                                      Date: 12/14/2026 10:30 AM
+973 WAUPUN, WI                                                      Date: 12/15/2026 10:30 AM
                                Axxis Petroleum Gross Price Report which excludes prompt pay discounts
 Supplier                       NO2ULS  UNL-87  PRM-91   ULC10   MDC10  P91C10  P92C10  P93C10   ULC15 
 -----------------------------  ------  ------  ------  ------  ------  ------  ------  ------  ------ 
-Contract Average               2.9677  2.3293  3.2997  2.2063  2.6756  2.6570  2.6500  3.1859  2.1340
+Contract Average               2.9096  2.2438  3.1986  2.1173  2.5846  2.5770  2.5700  3.0987  2.0422
 
 Contract Average calculated on Gross prices which exclude prompt pay discounts.
 Copyright © 2026 by Axxis Software LLC. Data obtained from sources deemed reliable.
