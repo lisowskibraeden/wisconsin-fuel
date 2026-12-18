@@ -30,7 +30,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":3.149},"FuelRadarDash":{"standard":3.109}},"terminal":{"wholesale":2.2468,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":3.149},"FuelRadarDash":{"standard":3.039}},"terminal":{"wholesale":2.1408,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":3.149},"FuelRadarDash":{"standard":3.039}},"terminal":{"wholesale":2.1331,"market":"Junction City, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":3.149},"FuelRadarDash":{"standard":3.009}},"terminal":{"wholesale":2.2148,"market":"Junction City, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":3.149},"FuelRadarDash":{"standard":3.009},"GasBuddy":{"standard":2.99}},"terminal":{"wholesale":2.2148,"market":"Junction City, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"GasBuddy":{"standard":2.99},"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":2.969}},"terminal":{"wholesale":2.2797,"market":"Junction City, WI","product":"ULC10"}}
     },
     "55003": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.49}}},
@@ -61,7 +62,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":3.039},"FuelRadarDash":{"standard":3.039}},"terminal":{"wholesale":2.1787,"market":"Superior, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.1635,"market":"Superior, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.969},"FuelRadarDash":{"standard":2.969}},"terminal":{"wholesale":2.1545,"market":"Superior, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.939},"FuelRadarDash":{"standard":2.969}},"terminal":{"wholesale":2.2582,"market":"Superior, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.939},"FuelRadarDash":{"standard":2.969}},"terminal":{"wholesale":2.2582,"market":"Superior, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":2.939},"FuelRadarDash":{"standard":2.939}},"terminal":{"wholesale":2.2857,"market":"Superior, WI","product":"ULC10"}}
     },
     "55005": {
       "2026-11-17": {"terminal":{"wholesale":2.2791,"market":"Chippewa Falls, WI","product":"ULC10"},"quotes":{"GasBuddy":{"standard":3.39},"Kwik Trip":{"standard":3.299}}},
@@ -91,7 +93,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":3.029},"FuelRadarDash":{"standard":3.029}},"terminal":{"wholesale":2.1769,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":3.029},"FuelRadarDash":{"standard":3.029}},"terminal":{"wholesale":2.1667,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":3.019}},"terminal":{"wholesale":2.1527,"market":"Chippewa Falls, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.979},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.257,"market":"Chippewa Falls, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.979},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.257,"market":"Chippewa Falls, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":2.979},"FuelRadarDash":{"standard":2.979}},"terminal":{"wholesale":2.2877,"market":"Chippewa Falls, WI","product":"ULC10"}}
     },
     "55007": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.99}}},
@@ -114,7 +117,8 @@
       "2026-12-14": {"terminal":{"wholesale":2.1787,"market":"Superior, WI","product":"ULC10"}},
       "2026-12-15": {"terminal":{"wholesale":2.1635,"market":"Superior, WI","product":"ULC10"}},
       "2026-12-16": {"terminal":{"wholesale":2.1545,"market":"Superior, WI","product":"ULC10"}},
-      "2026-12-17": {"terminal":{"wholesale":2.2582,"market":"Superior, WI","product":"ULC10"}}
+      "2026-12-17": {"terminal":{"wholesale":2.2582,"market":"Superior, WI","product":"ULC10"}},
+      "2026-12-18": {"terminal":{"wholesale":2.2857,"market":"Superior, WI","product":"ULC10"}}
     },
     "55009": {
       "2026-11-17": {"terminal":{"wholesale":2.3917,"market":"Green Bay, WI","product":"ULC10"},"quotes":{"GasBuddy":{"member":3.49,"standard":3.49},"Kwik Trip":{"standard":3.499}}},
@@ -144,7 +148,8 @@
       "2026-12-14": {"quotes":{"GasBuddy":{"standard":2.95},"Kwik Trip":{"standard":2.979},"FuelRadarDash":{"standard":2.979,"member":2.959}},"terminal":{"wholesale":2.3333,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"GasBuddy":{"standard":2.97},"Kwik Trip":{"standard":2.979},"FuelRadarDash":{"standard":2.979,"member":2.959}},"terminal":{"wholesale":2.2522,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.959},"GasBuddy":{"standard":2.95},"FuelRadarDash":{"standard":2.959,"member":2.959}},"terminal":{"wholesale":2.2383,"market":"Green Bay, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.939},"FuelRadarDash":{"standard":2.959,"member":2.939}},"terminal":{"wholesale":2.3197,"market":"Green Bay, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.939},"FuelRadarDash":{"standard":2.959,"member":2.939},"GasBuddy":{"standard":2.94}},"terminal":{"wholesale":2.3197,"market":"Green Bay, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"GasBuddy":{"standard":2.93},"Kwik Trip":{"standard":2.939},"FuelRadarDash":{"standard":2.939,"member":2.939}},"terminal":{"wholesale":2.3785,"market":"Green Bay, WI","product":"ULC10"}}
     },
     "55011": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.59}}},
@@ -175,7 +180,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":2.999},"GasBuddy":{"standard":2.94},"FuelRadarDash":{"standard":2.949}},"terminal":{"wholesale":2.1026,"market":"Rochester, MN","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":2.899}},"terminal":{"wholesale":2.1001,"market":"Rochester, MN","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":2.899}},"terminal":{"wholesale":2.089,"market":"Rochester, MN","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":2.899}},"terminal":{"wholesale":2.1922,"market":"Rochester, MN","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":2.899}},"terminal":{"wholesale":2.1922,"market":"Rochester, MN","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":2.899}},"terminal":{"wholesale":2.2234,"market":"Rochester, MN","product":"ULC10"}}
     },
     "55013": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.49}}},
@@ -199,7 +205,8 @@
       "2026-12-14": {"quotes":{"GasBuddy":{"standard":3.09}},"terminal":{"wholesale":2.1787,"market":"Superior, WI","product":"ULC10"}},
       "2026-12-15": {"terminal":{"wholesale":2.1635,"market":"Superior, WI","product":"ULC10"}},
       "2026-12-16": {"terminal":{"wholesale":2.1545,"market":"Superior, WI","product":"ULC10"}},
-      "2026-12-17": {"terminal":{"wholesale":2.2582,"market":"Superior, WI","product":"ULC10"}}
+      "2026-12-17": {"terminal":{"wholesale":2.2582,"market":"Superior, WI","product":"ULC10"}},
+      "2026-12-18": {"terminal":{"wholesale":2.2857,"market":"Superior, WI","product":"ULC10"}}
     },
     "55015": {
       "2026-11-17": {"terminal":{"wholesale":2.3917,"market":"Green Bay, WI","product":"ULC10"},"quotes":{"GasBuddy":{"standard":3.39},"Kwik Trip":{"standard":3.399}}},
@@ -229,7 +236,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":2.959},"GasBuddy":{"standard":2.95},"FuelRadarDash":{"standard":2.959}},"terminal":{"wholesale":2.3333,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"GasBuddy":{"standard":2.95},"Kwik Trip":{"standard":2.959},"FuelRadarDash":{"standard":2.959}},"terminal":{"wholesale":2.2522,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.949},"GasBuddy":{"standard":2.94},"FuelRadarDash":{"standard":2.959}},"terminal":{"wholesale":2.2383,"market":"Green Bay, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.949},"FuelRadarDash":{"standard":2.949}},"terminal":{"wholesale":2.3197,"market":"Green Bay, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.949},"FuelRadarDash":{"standard":2.949},"GasBuddy":{"standard":2.94}},"terminal":{"wholesale":2.3197,"market":"Green Bay, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"GasBuddy":{"standard":2.94},"Kwik Trip":{"standard":2.899},"FuelRadarDash":{"standard":2.949}},"terminal":{"wholesale":2.3785,"market":"Green Bay, WI","product":"ULC10"}}
     },
     "55017": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.14}}},
@@ -260,7 +268,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":2.779},"FuelRadarDash":{"standard":2.779}},"terminal":{"wholesale":2.1769,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":2.779},"FuelRadarDash":{"standard":2.779}},"terminal":{"wholesale":2.1667,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.779},"FuelRadarDash":{"standard":2.749}},"terminal":{"wholesale":2.1527,"market":"Chippewa Falls, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.779},"FuelRadarDash":{"standard":2.749}},"terminal":{"wholesale":2.257,"market":"Chippewa Falls, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.779},"FuelRadarDash":{"standard":2.749}},"terminal":{"wholesale":2.257,"market":"Chippewa Falls, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":2.779},"FuelRadarDash":{"standard":2.649}},"terminal":{"wholesale":2.2877,"market":"Chippewa Falls, WI","product":"ULC10"}}
     },
     "55019": {
       "2026-11-17": {"terminal":{"wholesale":2.2791,"market":"Chippewa Falls, WI","product":"ULC10"},"quotes":{"GasBuddy":{"standard":3.3},"Kwik Trip":{"standard":3.389}}},
@@ -290,7 +299,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":3.029},"GasBuddy":{"standard":2.97},"FuelRadarDash":{"standard":2.779}},"terminal":{"wholesale":2.1769,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":2.979},"FuelRadarDash":{"standard":2.779}},"terminal":{"wholesale":2.1667,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.979},"FuelRadarDash":{"standard":2.779}},"terminal":{"wholesale":2.1527,"market":"Chippewa Falls, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.979},"FuelRadarDash":{"standard":2.779}},"terminal":{"wholesale":2.257,"market":"Chippewa Falls, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.979},"FuelRadarDash":{"standard":2.779}},"terminal":{"wholesale":2.257,"market":"Chippewa Falls, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":2.959},"FuelRadarDash":{"standard":2.779}},"terminal":{"wholesale":2.2877,"market":"Chippewa Falls, WI","product":"ULC10"}}
     },
     "55021": {
       "2026-11-17": {"terminal":{"wholesale":2.278,"market":"Madison, WI","product":"ULC10"},"quotes":{"GasBuddy":{"standard":3.35},"Kwik Trip":{"standard":3.339}}},
@@ -320,7 +330,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":3.019},"GasBuddy":{"standard":2.95},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.1817,"market":"Madison, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"GasBuddy":{"standard":3.19},"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.0913,"market":"Madison, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.959},"FuelRadarDash":{"standard":2.949}},"terminal":{"wholesale":2.0869,"market":"Madison, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.959},"FuelRadarDash":{"standard":2.949}},"terminal":{"wholesale":2.169,"market":"Madison, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.959},"FuelRadarDash":{"standard":2.949}},"terminal":{"wholesale":2.169,"market":"Madison, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":2.959},"FuelRadarDash":{"standard":2.949}},"terminal":{"wholesale":2.236,"market":"Madison, WI","product":"ULC10"}}
     },
     "55023": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.79}}},
@@ -351,7 +362,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":3.179},"GasBuddy":{"standard":3.14},"FuelRadarDash":{"standard":3.179}},"terminal":{"wholesale":2.123,"market":"Dubuque, IA","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":3.179},"FuelRadarDash":{"standard":3.179}},"terminal":{"wholesale":2.1186,"market":"Dubuque, IA","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":3.169},"FuelRadarDash":{"standard":3.169}},"terminal":{"wholesale":2.1151,"market":"Dubuque, IA","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":3.169},"FuelRadarDash":{"standard":3.169}},"terminal":{"wholesale":2.2053,"market":"Dubuque, IA","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":3.169},"FuelRadarDash":{"standard":3.169}},"terminal":{"wholesale":2.2053,"market":"Dubuque, IA","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":3.099},"FuelRadarDash":{"standard":3.099}},"terminal":{"wholesale":2.2318,"market":"Dubuque, IA","product":"ULC10"}}
     },
     "55025": {
       "2026-11-01": {"quotes":{"GasBuddy":{"standard":3.99}}},
@@ -388,7 +400,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":2.999},"GasBuddy":{"standard":2.95},"FuelRadarDash":{"standard":2.999,"member":2.999}},"terminal":{"wholesale":2.1817,"market":"Madison, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"GasBuddy":{"member":2.99,"standard":2.99},"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":2.999,"member":2.999}},"terminal":{"wholesale":2.0913,"market":"Madison, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.899},"GasBuddy":{"standard":2.89},"FuelRadarDash":{"standard":2.899,"member":2.999}},"terminal":{"wholesale":2.0869,"market":"Madison, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"GasBuddy":{"member":2.89,"standard":2.89},"Kwik Trip":{"standard":2.899},"FuelRadarDash":{"standard":2.899,"member":2.899}},"terminal":{"wholesale":2.169,"market":"Madison, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"GasBuddy":{"member":2.89,"standard":2.89},"Kwik Trip":{"standard":2.899},"FuelRadarDash":{"standard":2.899,"member":2.899}},"terminal":{"wholesale":2.169,"market":"Madison, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"GasBuddy":{"member":2.89,"standard":2.89},"Kwik Trip":{"standard":2.899},"FuelRadarDash":{"standard":2.899,"member":2.899}},"terminal":{"wholesale":2.236,"market":"Madison, WI","product":"ULC10"}}
     },
     "55027": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.34}}},
@@ -419,7 +432,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":2.919},"FuelRadarDash":{"standard":2.919}},"terminal":{"wholesale":2.2063,"market":"Waupun, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":2.919},"FuelRadarDash":{"standard":2.919},"GasBuddy":{"standard":2.91}},"terminal":{"wholesale":2.1173,"market":"Waupun, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.919},"GasBuddy":{"standard":2.83},"FuelRadarDash":{"standard":2.919}},"terminal":{"wholesale":2.1069,"market":"Waupun, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.899},"FuelRadarDash":{"standard":2.899}},"terminal":{"wholesale":2.1941,"market":"Waupun, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.899},"FuelRadarDash":{"standard":2.899}},"terminal":{"wholesale":2.1941,"market":"Waupun, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"GasBuddy":{"standard":2.91},"Kwik Trip":{"standard":2.899},"FuelRadarDash":{"standard":2.899}},"terminal":{"wholesale":2.2609,"market":"Waupun, WI","product":"ULC10"}}
     },
     "55029": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.59}}},
@@ -450,7 +464,8 @@
       "2026-12-14": {"quotes":{"FuelRadarDash":{"standard":2.979}},"terminal":{"wholesale":2.3333,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"FuelRadarDash":{"standard":2.979}},"terminal":{"wholesale":2.2522,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"FuelRadarDash":{"standard":2.979}},"terminal":{"wholesale":2.2383,"market":"Green Bay, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"FuelRadarDash":{"standard":2.959}},"terminal":{"wholesale":2.3197,"market":"Green Bay, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"FuelRadarDash":{"standard":2.959}},"terminal":{"wholesale":2.3197,"market":"Green Bay, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"FuelRadarDash":{"standard":2.959}},"terminal":{"wholesale":2.3785,"market":"Green Bay, WI","product":"ULC10"}}
     },
     "55031": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.79}}},
@@ -481,7 +496,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":2.939},"FuelRadarDash":{"standard":2.939}},"terminal":{"wholesale":2.1787,"market":"Superior, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":2.899},"FuelRadarDash":{"standard":2.899},"GasBuddy":{"standard":3.04}},"terminal":{"wholesale":2.1635,"market":"Superior, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.869},"GasBuddy":{"standard":2.86},"FuelRadarDash":{"standard":2.869}},"terminal":{"wholesale":2.1545,"market":"Superior, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.869},"FuelRadarDash":{"standard":2.869}},"terminal":{"wholesale":2.2582,"market":"Superior, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.869},"FuelRadarDash":{"standard":2.869}},"terminal":{"wholesale":2.2582,"market":"Superior, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":2.859},"FuelRadarDash":{"standard":2.869}},"terminal":{"wholesale":2.2857,"market":"Superior, WI","product":"ULC10"}}
     },
     "55033": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.39}}},
@@ -512,7 +528,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":2.959},"FuelRadarDash":{"standard":2.959}},"terminal":{"wholesale":2.1769,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":2.959},"FuelRadarDash":{"standard":2.959}},"terminal":{"wholesale":2.1667,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.949},"FuelRadarDash":{"standard":2.949}},"terminal":{"wholesale":2.1527,"market":"Chippewa Falls, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.929},"FuelRadarDash":{"standard":2.949}},"terminal":{"wholesale":2.257,"market":"Chippewa Falls, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.929},"FuelRadarDash":{"standard":2.949}},"terminal":{"wholesale":2.257,"market":"Chippewa Falls, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":2.929},"FuelRadarDash":{"standard":2.929}},"terminal":{"wholesale":2.2877,"market":"Chippewa Falls, WI","product":"ULC10"}}
     },
     "55035": {
       "2026-11-17": {"terminal":{"wholesale":2.2791,"market":"Chippewa Falls, WI","product":"ULC10"},"quotes":{"Kwik Trip":{"standard":3.249}}},
@@ -542,7 +559,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":2.899},"GasBuddy":{"standard":2.89},"FuelRadarDash":{"standard":2.899,"member":2.899}},"terminal":{"wholesale":2.1769,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"GasBuddy":{"standard":2.89},"Kwik Trip":{"standard":2.899},"FuelRadarDash":{"standard":2.899,"member":2.899}},"terminal":{"wholesale":2.1667,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.849},"GasBuddy":{"standard":2.84},"FuelRadarDash":{"standard":2.899,"member":2.899}},"terminal":{"wholesale":2.1527,"market":"Chippewa Falls, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.849},"FuelRadarDash":{"standard":2.849,"member":2.899}},"terminal":{"wholesale":2.257,"market":"Chippewa Falls, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.849},"FuelRadarDash":{"standard":2.849,"member":2.899},"GasBuddy":{"standard":2.84}},"terminal":{"wholesale":2.257,"market":"Chippewa Falls, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"GasBuddy":{"standard":2.84},"Kwik Trip":{"standard":2.849},"FuelRadarDash":{"standard":2.849,"member":2.899}},"terminal":{"wholesale":2.2877,"market":"Chippewa Falls, WI","product":"ULC10"}}
     },
     "55037": {
       "2026-11-17": {"terminal":{"wholesale":2.3917,"market":"Green Bay, WI","product":"ULC10"}},
@@ -563,7 +581,8 @@
       "2026-12-14": {"terminal":{"wholesale":2.3333,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-15": {"terminal":{"wholesale":2.2522,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-16": {"terminal":{"wholesale":2.2383,"market":"Green Bay, WI","product":"ULC10"}},
-      "2026-12-17": {"terminal":{"wholesale":2.3197,"market":"Green Bay, WI","product":"ULC10"}}
+      "2026-12-17": {"terminal":{"wholesale":2.3197,"market":"Green Bay, WI","product":"ULC10"}},
+      "2026-12-18": {"terminal":{"wholesale":2.3785,"market":"Green Bay, WI","product":"ULC10"}}
     },
     "55039": {
       "2026-11-17": {"terminal":{"wholesale":2.3051,"market":"Waupun, WI","product":"ULC10"},"quotes":{"Kwik Trip":{"standard":3.299}}},
@@ -593,7 +612,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":2.929},"GasBuddy":{"standard":2.9},"FuelRadarDash":{"standard":2.929}},"terminal":{"wholesale":2.2063,"market":"Waupun, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"GasBuddy":{"standard":2.89},"Kwik Trip":{"standard":2.899},"FuelRadarDash":{"standard":2.899}},"terminal":{"wholesale":2.1173,"market":"Waupun, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.879},"GasBuddy":{"standard":2.85},"FuelRadarDash":{"standard":2.899}},"terminal":{"wholesale":2.1069,"market":"Waupun, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.859},"FuelRadarDash":{"standard":2.859}},"terminal":{"wholesale":2.1941,"market":"Waupun, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.859},"FuelRadarDash":{"standard":2.859}},"terminal":{"wholesale":2.1941,"market":"Waupun, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":2.859},"FuelRadarDash":{"standard":2.859}},"terminal":{"wholesale":2.2609,"market":"Waupun, WI","product":"ULC10"}}
     },
     "55041": {
       "2026-11-17": {"terminal":{"wholesale":2.3917,"market":"Green Bay, WI","product":"ULC10"}},
@@ -614,7 +634,8 @@
       "2026-12-14": {"terminal":{"wholesale":2.3333,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-15": {"terminal":{"wholesale":2.2522,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-16": {"terminal":{"wholesale":2.2383,"market":"Green Bay, WI","product":"ULC10"}},
-      "2026-12-17": {"terminal":{"wholesale":2.3197,"market":"Green Bay, WI","product":"ULC10"}}
+      "2026-12-17": {"terminal":{"wholesale":2.3197,"market":"Green Bay, WI","product":"ULC10"}},
+      "2026-12-18": {"terminal":{"wholesale":2.3785,"market":"Green Bay, WI","product":"ULC10"}}
     },
     "55043": {
       "2026-11-17": {"terminal":{"wholesale":2.2283,"market":"Dubuque, IA","product":"ULC10"},"quotes":{"Kwik Trip":{"standard":3.599}}},
@@ -644,7 +665,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":3.079},"GasBuddy":{"standard":3.07},"FuelRadarDash":{"standard":3.079}},"terminal":{"wholesale":2.123,"market":"Dubuque, IA","product":"ULC10"}},
       "2026-12-15": {"quotes":{"GasBuddy":{"standard":3.07},"Kwik Trip":{"standard":3.079},"FuelRadarDash":{"standard":3.079}},"terminal":{"wholesale":2.1186,"market":"Dubuque, IA","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":3.039},"FuelRadarDash":{"standard":3.039}},"terminal":{"wholesale":2.1151,"market":"Dubuque, IA","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.939},"FuelRadarDash":{"standard":3.039}},"terminal":{"wholesale":2.2053,"market":"Dubuque, IA","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.939},"FuelRadarDash":{"standard":3.039}},"terminal":{"wholesale":2.2053,"market":"Dubuque, IA","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":2.939},"FuelRadarDash":{"standard":2.939}},"terminal":{"wholesale":2.2318,"market":"Dubuque, IA","product":"ULC10"}}
     },
     "55045": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.69}}},
@@ -675,7 +697,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":3.099},"FuelRadarDash":{"standard":3.099}},"terminal":{"wholesale":2.1817,"market":"Madison, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":3.099},"FuelRadarDash":{"standard":3.099}},"terminal":{"wholesale":2.0913,"market":"Madison, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":3.099},"FuelRadarDash":{"standard":3.099}},"terminal":{"wholesale":2.0869,"market":"Madison, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":3.099},"FuelRadarDash":{"standard":3.099}},"terminal":{"wholesale":2.169,"market":"Madison, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":3.099},"FuelRadarDash":{"standard":3.099}},"terminal":{"wholesale":2.169,"market":"Madison, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":3.099},"FuelRadarDash":{"standard":3.099}},"terminal":{"wholesale":2.236,"market":"Madison, WI","product":"ULC10"}}
     },
     "55047": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.59}}},
@@ -706,7 +729,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":3.099},"FuelRadarDash":{"standard":3.099}},"terminal":{"wholesale":2.2063,"market":"Waupun, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":3.099},"FuelRadarDash":{"standard":3.099}},"terminal":{"wholesale":2.1173,"market":"Waupun, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":3.099},"FuelRadarDash":{"standard":3.099}},"terminal":{"wholesale":2.1069,"market":"Waupun, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.1941,"market":"Waupun, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.1941,"market":"Waupun, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.2609,"market":"Waupun, WI","product":"ULC10"}}
     },
     "55049": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.69}}},
@@ -737,7 +761,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":3.199},"FuelRadarDash":{"standard":3.199}},"terminal":{"wholesale":2.1817,"market":"Madison, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":3.199},"FuelRadarDash":{"standard":3.199}},"terminal":{"wholesale":2.0913,"market":"Madison, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":3.199},"FuelRadarDash":{"standard":3.199}},"terminal":{"wholesale":2.0869,"market":"Madison, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":3.199},"FuelRadarDash":{"standard":3.199}},"terminal":{"wholesale":2.169,"market":"Madison, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":3.199},"FuelRadarDash":{"standard":3.199}},"terminal":{"wholesale":2.169,"market":"Madison, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"GasBuddy":{"standard":3.09},"Kwik Trip":{"standard":3.099},"FuelRadarDash":{"standard":3.099}},"terminal":{"wholesale":2.236,"market":"Madison, WI","product":"ULC10"}}
     },
     "55051": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.79}}},
@@ -759,7 +784,8 @@
       "2026-12-14": {"terminal":{"wholesale":2.1787,"market":"Superior, WI","product":"ULC10"}},
       "2026-12-15": {"terminal":{"wholesale":2.1635,"market":"Superior, WI","product":"ULC10"}},
       "2026-12-16": {"terminal":{"wholesale":2.1545,"market":"Superior, WI","product":"ULC10"}},
-      "2026-12-17": {"terminal":{"wholesale":2.2582,"market":"Superior, WI","product":"ULC10"}}
+      "2026-12-17": {"terminal":{"wholesale":2.2582,"market":"Superior, WI","product":"ULC10"}},
+      "2026-12-18": {"terminal":{"wholesale":2.2857,"market":"Superior, WI","product":"ULC10"}}
     },
     "55053": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.59}}},
@@ -790,7 +816,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":2.979},"FuelRadarDash":{"standard":2.979}},"terminal":{"wholesale":2.2468,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":2.979},"FuelRadarDash":{"standard":2.979},"GasBuddy":{"standard":3.04}},"terminal":{"wholesale":2.1408,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.949},"GasBuddy":{"standard":2.95},"FuelRadarDash":{"standard":2.959}},"terminal":{"wholesale":2.1331,"market":"Junction City, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.949},"FuelRadarDash":{"standard":2.949}},"terminal":{"wholesale":2.2148,"market":"Junction City, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.949},"FuelRadarDash":{"standard":2.949}},"terminal":{"wholesale":2.2148,"market":"Junction City, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":2.949},"FuelRadarDash":{"standard":2.949}},"terminal":{"wholesale":2.2797,"market":"Junction City, WI","product":"ULC10"}}
     },
     "55055": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.43}}},
@@ -821,7 +848,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":2.919},"GasBuddy":{"standard":3.19},"FuelRadarDash":{"standard":2.919}},"terminal":{"wholesale":2.1817,"market":"Madison, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":2.919},"FuelRadarDash":{"standard":2.919}},"terminal":{"wholesale":2.0913,"market":"Madison, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.919},"FuelRadarDash":{"standard":2.919}},"terminal":{"wholesale":2.0869,"market":"Madison, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.919},"FuelRadarDash":{"standard":2.919}},"terminal":{"wholesale":2.169,"market":"Madison, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.919},"FuelRadarDash":{"standard":2.919},"GasBuddy":{"standard":2.91}},"terminal":{"wholesale":2.169,"market":"Madison, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"GasBuddy":{"standard":2.91},"Kwik Trip":{"standard":2.919},"FuelRadarDash":{"standard":2.919}},"terminal":{"wholesale":2.236,"market":"Madison, WI","product":"ULC10"}}
     },
     "55057": {
       "2026-11-17": {"terminal":{"wholesale":2.3449,"market":"Junction City, WI","product":"ULC10"},"quotes":{"GasBuddy":{"standard":3.39},"Kwik Trip":{"standard":3.599}}},
@@ -851,7 +879,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":2.989},"FuelRadarDash":{"standard":2.989}},"terminal":{"wholesale":2.2468,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":2.949},"FuelRadarDash":{"standard":2.949}},"terminal":{"wholesale":2.1408,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.949},"FuelRadarDash":{"standard":2.949}},"terminal":{"wholesale":2.1331,"market":"Junction City, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.949},"FuelRadarDash":{"standard":2.949}},"terminal":{"wholesale":2.2148,"market":"Junction City, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.949},"FuelRadarDash":{"standard":2.949},"GasBuddy":{"standard":2.99}},"terminal":{"wholesale":2.2148,"market":"Junction City, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"GasBuddy":{"standard":2.94},"Kwik Trip":{"standard":2.949},"FuelRadarDash":{"standard":2.949}},"terminal":{"wholesale":2.2797,"market":"Junction City, WI","product":"ULC10"}}
     },
     "55059": {
       "2026-11-17": {"terminal":{"wholesale":2.2492,"market":"Milwaukee, WI","product":"87RE10"},"quotes":{"GasBuddy":{"member":3.14,"standard":3.14},"Kwik Trip":{"standard":3.149}}},
@@ -881,7 +910,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":2.959},"FuelRadarDash":{"standard":2.959,"member":2.989}},"terminal":{"wholesale":2.1691,"market":"Milwaukee, WI","product":"87RE10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":2.959},"FuelRadarDash":{"standard":2.959,"member":2.899},"GasBuddy":{"standard":2.97}},"terminal":{"wholesale":2.0809,"market":"Milwaukee, WI","product":"87RE10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.899},"GasBuddy":{"standard":2.84,"member":2.89},"FuelRadarDash":{"standard":2.899,"member":2.899}},"terminal":{"wholesale":2.0715,"market":"Milwaukee, WI","product":"87RE10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.899},"FuelRadarDash":{"standard":2.899,"member":2.899}},"terminal":{"wholesale":2.1523,"market":"Milwaukee, WI","product":"87RE10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.899},"FuelRadarDash":{"standard":2.899,"member":2.899},"GasBuddy":{"standard":2.89}},"terminal":{"wholesale":2.1523,"market":"Milwaukee, WI","product":"87RE10"}},
+      "2026-12-18": {"quotes":{"GasBuddy":{"standard":2.84,"member":2.84},"Kwik Trip":{"standard":2.849},"FuelRadarDash":{"standard":2.899,"member":2.849}},"terminal":{"wholesale":2.2169,"market":"Milwaukee, WI","product":"87RE10"}}
     },
     "55061": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.51}}},
@@ -912,7 +942,8 @@
       "2026-12-14": {"quotes":{"FuelRadarDash":{"standard":3.099}},"terminal":{"wholesale":2.3333,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"FuelRadarDash":{"standard":3.099}},"terminal":{"wholesale":2.2522,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"FuelRadarDash":{"standard":3.079}},"terminal":{"wholesale":2.2383,"market":"Green Bay, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"FuelRadarDash":{"standard":3.059}},"terminal":{"wholesale":2.3197,"market":"Green Bay, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"FuelRadarDash":{"standard":3.059}},"terminal":{"wholesale":2.3197,"market":"Green Bay, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"FuelRadarDash":{"standard":3.059}},"terminal":{"wholesale":2.3785,"market":"Green Bay, WI","product":"ULC10"}}
     },
     "55063": {
       "2026-11-17": {"terminal":{"wholesale":2.2415,"market":"Rochester, MN","product":"ULC10"},"quotes":{"GasBuddy":{"standard":3.39},"Kwik Trip":{"standard":3.399}}},
@@ -942,7 +973,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":3.049},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.1026,"market":"Rochester, MN","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":3.049},"FuelRadarDash":{"standard":2.999},"GasBuddy":{"standard":3.14}},"terminal":{"wholesale":2.1001,"market":"Rochester, MN","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.999},"GasBuddy":{"standard":2.99},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.089,"market":"Rochester, MN","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.949},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.1922,"market":"Rochester, MN","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.949},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.1922,"market":"Rochester, MN","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":2.949},"FuelRadarDash":{"standard":2.949}},"terminal":{"wholesale":2.2234,"market":"Rochester, MN","product":"ULC10"}}
     },
     "55065": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.69}}},
@@ -973,7 +1005,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":3.119},"FuelRadarDash":{"standard":3.119}},"terminal":{"wholesale":2.123,"market":"Dubuque, IA","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":3.079},"FuelRadarDash":{"standard":3.079}},"terminal":{"wholesale":2.1186,"market":"Dubuque, IA","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":3.079},"FuelRadarDash":{"standard":3.079}},"terminal":{"wholesale":2.1151,"market":"Dubuque, IA","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":3.079}},"terminal":{"wholesale":2.2053,"market":"Dubuque, IA","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":3.079},"GasBuddy":{"standard":3.19}},"terminal":{"wholesale":2.2053,"market":"Dubuque, IA","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"GasBuddy":{"standard":2.99},"Kwik Trip":{"standard":2.959},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.2318,"market":"Dubuque, IA","product":"ULC10"}}
     },
     "55067": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.67}}},
@@ -1004,7 +1037,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":3.249},"FuelRadarDash":{"standard":3.249}},"terminal":{"wholesale":2.2468,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":3.199},"FuelRadarDash":{"standard":3.199}},"terminal":{"wholesale":2.1408,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":3.149},"GasBuddy":{"standard":3.12,"cash":3.19},"FuelRadarDash":{"standard":3.159}},"terminal":{"wholesale":2.1331,"market":"Junction City, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":3.149},"FuelRadarDash":{"standard":3.149}},"terminal":{"wholesale":2.2148,"market":"Junction City, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":3.149},"FuelRadarDash":{"standard":3.149}},"terminal":{"wholesale":2.2148,"market":"Junction City, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":3.099},"FuelRadarDash":{"standard":3.099}},"terminal":{"wholesale":2.2797,"market":"Junction City, WI","product":"ULC10"}}
     },
     "55069": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.59}}},
@@ -1035,7 +1069,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":3.099},"FuelRadarDash":{"standard":3.099}},"terminal":{"wholesale":2.2468,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":3.049},"FuelRadarDash":{"standard":3.049}},"terminal":{"wholesale":2.1408,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.1331,"market":"Junction City, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.949},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.2148,"market":"Junction City, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.949},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.2148,"market":"Junction City, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":2.949},"FuelRadarDash":{"standard":2.949}},"terminal":{"wholesale":2.2797,"market":"Junction City, WI","product":"ULC10"}}
     },
     "55071": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.47}}},
@@ -1066,7 +1101,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":3.029},"FuelRadarDash":{"standard":3.029}},"terminal":{"wholesale":2.3333,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":2.999},"GasBuddy":{"standard":3.04}},"terminal":{"wholesale":2.2522,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.979},"FuelRadarDash":{"standard":2.979}},"terminal":{"wholesale":2.2383,"market":"Green Bay, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.979},"FuelRadarDash":{"standard":2.979}},"terminal":{"wholesale":2.3197,"market":"Green Bay, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.979},"FuelRadarDash":{"standard":2.979}},"terminal":{"wholesale":2.3197,"market":"Green Bay, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":2.979},"FuelRadarDash":{"standard":2.979}},"terminal":{"wholesale":2.3785,"market":"Green Bay, WI","product":"ULC10"}}
     },
     "55073": {
       "2026-11-17": {"terminal":{"wholesale":2.3449,"market":"Junction City, WI","product":"ULC10"},"quotes":{"GasBuddy":{"standard":3.54},"Kwik Trip":{"standard":3.699}}},
@@ -1096,7 +1132,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":3.059},"FuelRadarDash":{"standard":3.059}},"terminal":{"wholesale":2.2468,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":3.039},"FuelRadarDash":{"standard":3.039},"GasBuddy":{"standard":2.97}},"terminal":{"wholesale":2.1408,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.969},"GasBuddy":{"standard":2.95},"FuelRadarDash":{"standard":2.969}},"terminal":{"wholesale":2.1331,"market":"Junction City, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.959},"FuelRadarDash":{"standard":2.959}},"terminal":{"wholesale":2.2148,"market":"Junction City, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.959},"FuelRadarDash":{"standard":2.959}},"terminal":{"wholesale":2.2148,"market":"Junction City, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":2.959},"FuelRadarDash":{"standard":2.959}},"terminal":{"wholesale":2.2797,"market":"Junction City, WI","product":"ULC10"}}
     },
     "55075": {
       "2026-11-17": {"terminal":{"wholesale":2.3917,"market":"Green Bay, WI","product":"ULC10"},"quotes":{"GasBuddy":{"standard":3.18},"Kwik Trip":{"standard":3.239}}},
@@ -1126,7 +1163,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":2.879},"FuelRadarDash":{"standard":2.879}},"terminal":{"wholesale":2.3333,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":2.879},"FuelRadarDash":{"standard":2.879}},"terminal":{"wholesale":2.2522,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.859},"FuelRadarDash":{"standard":2.859}},"terminal":{"wholesale":2.2383,"market":"Green Bay, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.859},"FuelRadarDash":{"standard":2.859}},"terminal":{"wholesale":2.3197,"market":"Green Bay, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.859},"FuelRadarDash":{"standard":2.859},"GasBuddy":{"standard":2.85}},"terminal":{"wholesale":2.3197,"market":"Green Bay, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"GasBuddy":{"standard":2.85},"Kwik Trip":{"standard":2.859},"FuelRadarDash":{"standard":2.859}},"terminal":{"wholesale":2.3785,"market":"Green Bay, WI","product":"ULC10"}}
     },
     "55077": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.69}}},
@@ -1157,7 +1195,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":3.099},"FuelRadarDash":{"standard":3.099}},"terminal":{"wholesale":2.2063,"market":"Waupun, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":3.099},"FuelRadarDash":{"standard":3.099}},"terminal":{"wholesale":2.1173,"market":"Waupun, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":3.099},"FuelRadarDash":{"standard":3.099}},"terminal":{"wholesale":2.1069,"market":"Waupun, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.1941,"market":"Waupun, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.1941,"market":"Waupun, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.2609,"market":"Waupun, WI","product":"ULC10"}}
     },
     "55078": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.49}}},
@@ -1179,7 +1218,8 @@
       "2026-12-14": {"terminal":{"wholesale":2.3333,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-15": {"terminal":{"wholesale":2.2522,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-16": {"terminal":{"wholesale":2.2383,"market":"Green Bay, WI","product":"ULC10"}},
-      "2026-12-17": {"terminal":{"wholesale":2.3197,"market":"Green Bay, WI","product":"ULC10"}}
+      "2026-12-17": {"terminal":{"wholesale":2.3197,"market":"Green Bay, WI","product":"ULC10"}},
+      "2026-12-18": {"terminal":{"wholesale":2.3785,"market":"Green Bay, WI","product":"ULC10"}}
     },
     "55079": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.27}}},
@@ -1210,7 +1250,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":2.899},"GasBuddy":{"standard":2.89,"member":2.86},"FuelRadarDash":{"standard":2.899,"member":2.849}},"terminal":{"wholesale":2.1691,"market":"Milwaukee, WI","product":"87RE10"}},
       "2026-12-15": {"quotes":{"GasBuddy":{"standard":2.89},"Kwik Trip":{"standard":2.879},"FuelRadarDash":{"standard":2.879,"member":2.879}},"terminal":{"wholesale":2.0809,"market":"Milwaukee, WI","product":"87RE10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.849},"GasBuddy":{"standard":2.87},"FuelRadarDash":{"standard":2.849,"member":2.849}},"terminal":{"wholesale":2.0715,"market":"Milwaukee, WI","product":"87RE10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.849},"FuelRadarDash":{"standard":2.849,"member":2.849}},"terminal":{"wholesale":2.1523,"market":"Milwaukee, WI","product":"87RE10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.849},"FuelRadarDash":{"standard":2.849,"member":2.849},"GasBuddy":{"standard":2.89}},"terminal":{"wholesale":2.1523,"market":"Milwaukee, WI","product":"87RE10"}},
+      "2026-12-18": {"quotes":{"GasBuddy":{"standard":2.84,"member":2.81,"cash":3.39},"Kwik Trip":{"standard":2.849},"FuelRadarDash":{"standard":2.849,"member":2.849}},"terminal":{"wholesale":2.2169,"market":"Milwaukee, WI","product":"87RE10"}}
     },
     "55081": {
       "2026-11-17": {"terminal":{"wholesale":2.3449,"market":"Junction City, WI","product":"ULC10"},"quotes":{"Kwik Trip":{"standard":3.599}}},
@@ -1240,7 +1281,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":3.049},"FuelRadarDash":{"standard":3.049}},"terminal":{"wholesale":2.2468,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":3.049},"FuelRadarDash":{"standard":3.049}},"terminal":{"wholesale":2.1408,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":3.049},"FuelRadarDash":{"standard":3.049}},"terminal":{"wholesale":2.1331,"market":"Junction City, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":3.049},"FuelRadarDash":{"standard":3.049}},"terminal":{"wholesale":2.2148,"market":"Junction City, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":3.049},"FuelRadarDash":{"standard":3.049}},"terminal":{"wholesale":2.2148,"market":"Junction City, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":3.049},"FuelRadarDash":{"standard":3.049}},"terminal":{"wholesale":2.2797,"market":"Junction City, WI","product":"ULC10"}}
     },
     "55083": {
       "2026-11-17": {"terminal":{"wholesale":2.3917,"market":"Green Bay, WI","product":"ULC10"},"quotes":{"Kwik Trip":{"standard":3.599}}},
@@ -1270,7 +1312,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":3.189},"FuelRadarDash":{"standard":3.189}},"terminal":{"wholesale":2.3333,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":3.169},"FuelRadarDash":{"standard":3.169}},"terminal":{"wholesale":2.2522,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":3.139},"FuelRadarDash":{"standard":3.159}},"terminal":{"wholesale":2.2383,"market":"Green Bay, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":3.059},"FuelRadarDash":{"standard":3.139}},"terminal":{"wholesale":2.3197,"market":"Green Bay, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":3.059},"FuelRadarDash":{"standard":3.139}},"terminal":{"wholesale":2.3197,"market":"Green Bay, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":3.039},"FuelRadarDash":{"standard":3.059}},"terminal":{"wholesale":2.3785,"market":"Green Bay, WI","product":"ULC10"}}
     },
     "55085": {
       "2026-11-17": {"terminal":{"wholesale":2.3449,"market":"Junction City, WI","product":"ULC10"},"quotes":{"Kwik Trip":{"standard":3.799}}},
@@ -1300,7 +1343,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":3.179},"GasBuddy":{"standard":3.23},"FuelRadarDash":{"standard":3.179}},"terminal":{"wholesale":2.2468,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"GasBuddy":{"standard":3.21},"Kwik Trip":{"standard":3.159},"FuelRadarDash":{"standard":3.159}},"terminal":{"wholesale":2.1408,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":3.129},"FuelRadarDash":{"standard":3.159}},"terminal":{"wholesale":2.1331,"market":"Junction City, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":3.099},"FuelRadarDash":{"standard":3.129}},"terminal":{"wholesale":2.2148,"market":"Junction City, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":3.099},"FuelRadarDash":{"standard":3.129}},"terminal":{"wholesale":2.2148,"market":"Junction City, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":3.079},"FuelRadarDash":{"standard":3.099}},"terminal":{"wholesale":2.2797,"market":"Junction City, WI","product":"ULC10"}}
     },
     "55087": {
       "2026-11-17": {"terminal":{"wholesale":2.3917,"market":"Green Bay, WI","product":"ULC10"},"quotes":{"Kwik Trip":{"standard":3.379}}},
@@ -1330,7 +1374,8 @@
       "2026-12-14": {"quotes":{"GasBuddy":{"standard":2.93},"Kwik Trip":{"standard":2.959},"FuelRadarDash":{"standard":2.959,"member":2.939}},"terminal":{"wholesale":2.3333,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"GasBuddy":{"standard":2.93},"Kwik Trip":{"standard":2.959},"FuelRadarDash":{"standard":2.959,"member":2.939}},"terminal":{"wholesale":2.2522,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.939},"GasBuddy":{"standard":2.89,"member":2.89},"FuelRadarDash":{"standard":2.939,"member":2.939}},"terminal":{"wholesale":2.2383,"market":"Green Bay, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.939},"FuelRadarDash":{"standard":2.939,"member":2.899}},"terminal":{"wholesale":2.3197,"market":"Green Bay, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.939},"FuelRadarDash":{"standard":2.939,"member":2.899},"GasBuddy":{"standard":2.89}},"terminal":{"wholesale":2.3197,"market":"Green Bay, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"GasBuddy":{"standard":2.89},"Kwik Trip":{"standard":2.899},"FuelRadarDash":{"standard":2.899,"member":2.929}},"terminal":{"wholesale":2.3785,"market":"Green Bay, WI","product":"ULC10"}}
     },
     "55089": {
       "2026-11-17": {"terminal":{"wholesale":2.2492,"market":"Milwaukee, WI","product":"87RE10"},"quotes":{"Kwik Trip":{"standard":3.699}}},
@@ -1360,7 +1405,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":2.999,"member":3.099}},"terminal":{"wholesale":2.1691,"market":"Milwaukee, WI","product":"87RE10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":2.999,"member":2.999}},"terminal":{"wholesale":2.0809,"market":"Milwaukee, WI","product":"87RE10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.959},"FuelRadarDash":{"standard":2.999,"member":2.999}},"terminal":{"wholesale":2.0715,"market":"Milwaukee, WI","product":"87RE10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.959},"FuelRadarDash":{"standard":2.959,"member":2.999}},"terminal":{"wholesale":2.1523,"market":"Milwaukee, WI","product":"87RE10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.959},"FuelRadarDash":{"standard":2.959,"member":2.999}},"terminal":{"wholesale":2.1523,"market":"Milwaukee, WI","product":"87RE10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":2.959},"FuelRadarDash":{"standard":2.959,"member":2.999}},"terminal":{"wholesale":2.2169,"market":"Milwaukee, WI","product":"87RE10"}}
     },
     "55091": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.49}}},
@@ -1391,7 +1437,8 @@
       "2026-12-14": {"quotes":{"FuelRadarDash":{"standard":3.049}},"terminal":{"wholesale":2.1769,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"FuelRadarDash":{"standard":3.049}},"terminal":{"wholesale":2.1667,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"FuelRadarDash":{"standard":3.049}},"terminal":{"wholesale":2.1527,"market":"Chippewa Falls, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.257,"market":"Chippewa Falls, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.257,"market":"Chippewa Falls, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.2877,"market":"Chippewa Falls, WI","product":"ULC10"}}
     },
     "55093": {
       "2026-11-17": {"terminal":{"wholesale":2.2316,"market":"Minneapolis / St. Paul, MN","product":"ULC10"},"quotes":{"GasBuddy":{"standard":3.39},"Kwik Trip":{"standard":3.599}}},
@@ -1421,7 +1468,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":3.199},"FuelRadarDash":{"standard":3.049}},"terminal":{"wholesale":2.1219,"market":"Minneapolis / St. Paul, MN","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":3.199},"FuelRadarDash":{"standard":3.049}},"terminal":{"wholesale":2.1138,"market":"Minneapolis / St. Paul, MN","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":3.099},"GasBuddy":{"standard":3.05},"FuelRadarDash":{"standard":3.049}},"terminal":{"wholesale":2.0978,"market":"Minneapolis / St. Paul, MN","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":3.099},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.1957,"market":"Minneapolis / St. Paul, MN","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":3.099},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.1957,"market":"Minneapolis / St. Paul, MN","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":3.049},"FuelRadarDash":{"standard":2.949}},"terminal":{"wholesale":2.2309,"market":"Minneapolis / St. Paul, MN","product":"ULC10"}}
     },
     "55095": {
       "2026-11-17": {"terminal":{"wholesale":2.2316,"market":"Minneapolis / St. Paul, MN","product":"ULC10"},"quotes":{"GasBuddy":{"standard":3.31},"Kwik Trip":{"standard":3.449}}},
@@ -1451,7 +1499,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.1219,"market":"Minneapolis / St. Paul, MN","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":2.979},"FuelRadarDash":{"standard":2.979}},"terminal":{"wholesale":2.1138,"market":"Minneapolis / St. Paul, MN","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.959},"FuelRadarDash":{"standard":2.979}},"terminal":{"wholesale":2.0978,"market":"Minneapolis / St. Paul, MN","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.939},"FuelRadarDash":{"standard":2.959}},"terminal":{"wholesale":2.1957,"market":"Minneapolis / St. Paul, MN","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.939},"FuelRadarDash":{"standard":2.959}},"terminal":{"wholesale":2.1957,"market":"Minneapolis / St. Paul, MN","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":2.929},"FuelRadarDash":{"standard":2.939}},"terminal":{"wholesale":2.2309,"market":"Minneapolis / St. Paul, MN","product":"ULC10"}}
     },
     "55097": {
       "2026-11-17": {"terminal":{"wholesale":2.3449,"market":"Junction City, WI","product":"ULC10"},"quotes":{"GasBuddy":{"standard":3.64},"Kwik Trip":{"standard":3.679}}},
@@ -1481,7 +1530,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":3.079},"GasBuddy":{"standard":3.03},"FuelRadarDash":{"standard":3.079}},"terminal":{"wholesale":2.2468,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":3.059},"FuelRadarDash":{"standard":3.059}},"terminal":{"wholesale":2.1408,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":3.029},"FuelRadarDash":{"standard":3.029}},"terminal":{"wholesale":2.1331,"market":"Junction City, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":3.029}},"terminal":{"wholesale":2.2148,"market":"Junction City, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":3.029}},"terminal":{"wholesale":2.2148,"market":"Junction City, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":2.979},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.2797,"market":"Junction City, WI","product":"ULC10"}}
     },
     "55099": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.65}}},
@@ -1512,7 +1562,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":3.319},"FuelRadarDash":{"standard":3.319}},"terminal":{"wholesale":2.1769,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":3.289},"FuelRadarDash":{"standard":3.289}},"terminal":{"wholesale":2.1667,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":3.139},"GasBuddy":{"standard":3.19,"cash":3.21},"FuelRadarDash":{"standard":3.199}},"terminal":{"wholesale":2.1527,"market":"Chippewa Falls, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":3.139},"FuelRadarDash":{"standard":3.139}},"terminal":{"wholesale":2.257,"market":"Chippewa Falls, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":3.139},"FuelRadarDash":{"standard":3.139}},"terminal":{"wholesale":2.257,"market":"Chippewa Falls, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":3.089},"FuelRadarDash":{"standard":3.089}},"terminal":{"wholesale":2.2877,"market":"Chippewa Falls, WI","product":"ULC10"}}
     },
     "55101": {
       "2026-11-17": {"terminal":{"wholesale":2.2492,"market":"Milwaukee, WI","product":"87RE10"},"quotes":{"GasBuddy":{"standard":3.18},"Kwik Trip":{"standard":3.299}}},
@@ -1542,7 +1593,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":2.859},"FuelRadarDash":{"standard":2.859}},"terminal":{"wholesale":2.1691,"market":"Milwaukee, WI","product":"87RE10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":2.859},"FuelRadarDash":{"standard":2.859},"GasBuddy":{"standard":2.85}},"terminal":{"wholesale":2.0809,"market":"Milwaukee, WI","product":"87RE10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.799},"GasBuddy":{"standard":2.87},"FuelRadarDash":{"standard":2.839}},"terminal":{"wholesale":2.0715,"market":"Milwaukee, WI","product":"87RE10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.799},"FuelRadarDash":{"standard":2.799}},"terminal":{"wholesale":2.1523,"market":"Milwaukee, WI","product":"87RE10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.799},"FuelRadarDash":{"standard":2.799},"GasBuddy":{"standard":2.77}},"terminal":{"wholesale":2.1523,"market":"Milwaukee, WI","product":"87RE10"}},
+      "2026-12-18": {"quotes":{"GasBuddy":{"standard":2.77},"Kwik Trip":{"standard":2.779},"FuelRadarDash":{"standard":2.779}},"terminal":{"wholesale":2.2169,"market":"Milwaukee, WI","product":"87RE10"}}
     },
     "55103": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.39}}},
@@ -1573,7 +1625,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":3.049},"FuelRadarDash":{"standard":3.049}},"terminal":{"wholesale":2.1817,"market":"Madison, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":3.049},"FuelRadarDash":{"standard":3.049}},"terminal":{"wholesale":2.0913,"market":"Madison, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":3.049},"FuelRadarDash":{"standard":3.049}},"terminal":{"wholesale":2.0869,"market":"Madison, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":3.049},"FuelRadarDash":{"standard":3.049}},"terminal":{"wholesale":2.169,"market":"Madison, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":3.049},"FuelRadarDash":{"standard":3.049}},"terminal":{"wholesale":2.169,"market":"Madison, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.236,"market":"Madison, WI","product":"ULC10"}}
     },
     "55105": {
       "2026-11-17": {"terminal":{"wholesale":2.3047,"market":"Rockford, IL","product":"ULC10"},"quotes":{"GasBuddy":{"standard":3.19},"Kwik Trip":{"standard":3.199}}},
@@ -1603,7 +1656,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":2.799}},"terminal":{"wholesale":2.2177,"market":"Rockford, IL","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":2.799},"GasBuddy":{"standard":2.99}},"terminal":{"wholesale":2.1259,"market":"Rockford, IL","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.899},"GasBuddy":{"standard":2.89},"FuelRadarDash":{"standard":2.799}},"terminal":{"wholesale":2.1282,"market":"Rockford, IL","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.899},"FuelRadarDash":{"standard":2.799}},"terminal":{"wholesale":2.2071,"market":"Rockford, IL","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.899},"FuelRadarDash":{"standard":2.799}},"terminal":{"wholesale":2.2071,"market":"Rockford, IL","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":2.899},"FuelRadarDash":{"standard":2.799}},"terminal":{"wholesale":2.2728,"market":"Rockford, IL","product":"ULC10"}}
     },
     "55107": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.49}}},
@@ -1634,7 +1688,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":3.049},"FuelRadarDash":{"standard":3.049}},"terminal":{"wholesale":2.1769,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":3.029},"FuelRadarDash":{"standard":3.029}},"terminal":{"wholesale":2.1667,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.969},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.1527,"market":"Chippewa Falls, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.969},"FuelRadarDash":{"standard":2.969}},"terminal":{"wholesale":2.257,"market":"Chippewa Falls, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.969},"FuelRadarDash":{"standard":2.969}},"terminal":{"wholesale":2.257,"market":"Chippewa Falls, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":2.949},"FuelRadarDash":{"standard":2.949}},"terminal":{"wholesale":2.2877,"market":"Chippewa Falls, WI","product":"ULC10"}}
     },
     "55109": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.65}}},
@@ -1665,7 +1720,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":3.059},"FuelRadarDash":{"standard":3.059}},"terminal":{"wholesale":2.1219,"market":"Minneapolis / St. Paul, MN","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":3.039},"FuelRadarDash":{"standard":3.039},"GasBuddy":{"standard":3.09}},"terminal":{"wholesale":2.1138,"market":"Minneapolis / St. Paul, MN","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.999},"GasBuddy":{"standard":2.99},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.0978,"market":"Minneapolis / St. Paul, MN","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.969},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.1957,"market":"Minneapolis / St. Paul, MN","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.969},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.1957,"market":"Minneapolis / St. Paul, MN","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":2.939},"FuelRadarDash":{"standard":2.969}},"terminal":{"wholesale":2.2309,"market":"Minneapolis / St. Paul, MN","product":"ULC10"}}
     },
     "55111": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.39}}},
@@ -1696,7 +1752,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":2.949},"FuelRadarDash":{"standard":2.949}},"terminal":{"wholesale":2.1817,"market":"Madison, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":2.949},"FuelRadarDash":{"standard":2.949}},"terminal":{"wholesale":2.0913,"market":"Madison, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.899},"FuelRadarDash":{"standard":2.949}},"terminal":{"wholesale":2.0869,"market":"Madison, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.899},"FuelRadarDash":{"standard":2.899}},"terminal":{"wholesale":2.169,"market":"Madison, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.899},"FuelRadarDash":{"standard":2.899}},"terminal":{"wholesale":2.169,"market":"Madison, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":2.899},"FuelRadarDash":{"standard":2.899}},"terminal":{"wholesale":2.236,"market":"Madison, WI","product":"ULC10"}}
     },
     "55113": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.79}}},
@@ -1727,7 +1784,8 @@
       "2026-12-14": {"quotes":{"FuelRadarDash":{"standard":3.299}},"terminal":{"wholesale":2.1769,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"FuelRadarDash":{"standard":3.299}},"terminal":{"wholesale":2.1667,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"FuelRadarDash":{"standard":3.299}},"terminal":{"wholesale":2.1527,"market":"Chippewa Falls, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"FuelRadarDash":{"standard":3.199}},"terminal":{"wholesale":2.257,"market":"Chippewa Falls, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"FuelRadarDash":{"standard":3.199}},"terminal":{"wholesale":2.257,"market":"Chippewa Falls, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"FuelRadarDash":{"standard":3.099}},"terminal":{"wholesale":2.2877,"market":"Chippewa Falls, WI","product":"ULC10"}}
     },
     "55115": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.1}}},
@@ -1758,7 +1816,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":2.749},"FuelRadarDash":{"standard":2.749}},"terminal":{"wholesale":2.3333,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":2.749},"FuelRadarDash":{"standard":2.749}},"terminal":{"wholesale":2.2522,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.749},"GasBuddy":{"standard":2.99},"FuelRadarDash":{"standard":2.749}},"terminal":{"wholesale":2.2383,"market":"Green Bay, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.749},"FuelRadarDash":{"standard":2.749}},"terminal":{"wholesale":2.3197,"market":"Green Bay, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.749},"FuelRadarDash":{"standard":2.749}},"terminal":{"wholesale":2.3197,"market":"Green Bay, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":2.749},"FuelRadarDash":{"standard":2.749}},"terminal":{"wholesale":2.3785,"market":"Green Bay, WI","product":"ULC10"}}
     },
     "55117": {
       "2026-11-17": {"terminal":{"wholesale":2.3051,"market":"Waupun, WI","product":"ULC10"},"quotes":{"GasBuddy":{"standard":2.94},"Kwik Trip":{"standard":2.949}}},
@@ -1788,7 +1847,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":2.799},"FuelRadarDash":{"standard":2.799}},"terminal":{"wholesale":2.2063,"market":"Waupun, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":2.799},"FuelRadarDash":{"standard":2.799},"GasBuddy":{"standard":2.94}},"terminal":{"wholesale":2.1173,"market":"Waupun, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.799},"GasBuddy":{"standard":2.79},"FuelRadarDash":{"standard":2.799}},"terminal":{"wholesale":2.1069,"market":"Waupun, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.799},"FuelRadarDash":{"standard":2.799}},"terminal":{"wholesale":2.1941,"market":"Waupun, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.799},"FuelRadarDash":{"standard":2.799}},"terminal":{"wholesale":2.1941,"market":"Waupun, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":2.799},"FuelRadarDash":{"standard":2.799}},"terminal":{"wholesale":2.2609,"market":"Waupun, WI","product":"ULC10"}}
     },
     "55119": {
       "2026-11-17": {"terminal":{"wholesale":2.2791,"market":"Chippewa Falls, WI","product":"ULC10"}},
@@ -1818,7 +1878,8 @@
       "2026-12-14": {"quotes":{"FuelRadarDash":{"standard":3.059}},"terminal":{"wholesale":2.1769,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"FuelRadarDash":{"standard":3.039}},"terminal":{"wholesale":2.1667,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"FuelRadarDash":{"standard":3.019}},"terminal":{"wholesale":2.1527,"market":"Chippewa Falls, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.257,"market":"Chippewa Falls, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.257,"market":"Chippewa Falls, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"FuelRadarDash":{"standard":2.979}},"terminal":{"wholesale":2.2877,"market":"Chippewa Falls, WI","product":"ULC10"}}
     },
     "55121": {
       "2026-11-17": {"terminal":{"wholesale":2.2791,"market":"Chippewa Falls, WI","product":"ULC10"},"quotes":{"GasBuddy":{"standard":3.34},"Kwik Trip":{"standard":3.449}}},
@@ -1848,7 +1909,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.1769,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.1667,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.1527,"market":"Chippewa Falls, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.257,"market":"Chippewa Falls, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.257,"market":"Chippewa Falls, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.2877,"market":"Chippewa Falls, WI","product":"ULC10"}}
     },
     "55123": {
       "2026-11-17": {"terminal":{"wholesale":2.2283,"market":"Dubuque, IA","product":"ULC10"},"quotes":{"GasBuddy":{"standard":3.49},"Kwik Trip":{"standard":3.499}}},
@@ -1878,7 +1940,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":2.989},"FuelRadarDash":{"standard":2.989}},"terminal":{"wholesale":2.123,"market":"Dubuque, IA","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":2.989},"FuelRadarDash":{"standard":2.989}},"terminal":{"wholesale":2.1186,"market":"Dubuque, IA","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.969},"FuelRadarDash":{"standard":2.989}},"terminal":{"wholesale":2.1151,"market":"Dubuque, IA","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.969},"FuelRadarDash":{"standard":2.969}},"terminal":{"wholesale":2.2053,"market":"Dubuque, IA","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.969},"FuelRadarDash":{"standard":2.969}},"terminal":{"wholesale":2.2053,"market":"Dubuque, IA","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":2.949},"FuelRadarDash":{"standard":2.969}},"terminal":{"wholesale":2.2318,"market":"Dubuque, IA","product":"ULC10"}}
     },
     "55125": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.79}}},
@@ -1909,7 +1972,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":3.239},"GasBuddy":{"standard":3.2},"FuelRadarDash":{"standard":3.239}},"terminal":{"wholesale":2.2468,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":3.239},"FuelRadarDash":{"standard":3.239}},"terminal":{"wholesale":2.1408,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":3.199},"FuelRadarDash":{"standard":3.209}},"terminal":{"wholesale":2.1331,"market":"Junction City, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":3.149},"FuelRadarDash":{"standard":3.199}},"terminal":{"wholesale":2.2148,"market":"Junction City, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":3.149},"FuelRadarDash":{"standard":3.199}},"terminal":{"wholesale":2.2148,"market":"Junction City, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":3.129},"FuelRadarDash":{"standard":3.149}},"terminal":{"wholesale":2.2797,"market":"Junction City, WI","product":"ULC10"}}
     },
     "55127": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.39}}},
@@ -1940,7 +2004,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":2.979},"FuelRadarDash":{"standard":2.979}},"terminal":{"wholesale":2.2177,"market":"Rockford, IL","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":2.979},"FuelRadarDash":{"standard":2.979}},"terminal":{"wholesale":2.1259,"market":"Rockford, IL","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.959},"FuelRadarDash":{"standard":2.969}},"terminal":{"wholesale":2.1282,"market":"Rockford, IL","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.949},"FuelRadarDash":{"standard":2.959}},"terminal":{"wholesale":2.2071,"market":"Rockford, IL","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.949},"FuelRadarDash":{"standard":2.959},"GasBuddy":{"standard":2.99}},"terminal":{"wholesale":2.2071,"market":"Rockford, IL","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"GasBuddy":{"standard":2.99},"Kwik Trip":{"standard":2.939},"FuelRadarDash":{"standard":2.949}},"terminal":{"wholesale":2.2728,"market":"Rockford, IL","product":"ULC10"}}
     },
     "55129": {
       "2026-11-17": {"terminal":{"wholesale":2.2842,"market":"Superior, WI","product":"ULC10"},"quotes":{"Kwik Trip":{"standard":3.599}}},
@@ -1970,7 +2035,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":3.199},"FuelRadarDash":{"standard":3.199}},"terminal":{"wholesale":2.1787,"market":"Superior, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":3.199},"FuelRadarDash":{"standard":3.199}},"terminal":{"wholesale":2.1635,"market":"Superior, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":3.199},"FuelRadarDash":{"standard":3.199}},"terminal":{"wholesale":2.1545,"market":"Superior, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":3.099},"FuelRadarDash":{"standard":3.199}},"terminal":{"wholesale":2.2582,"market":"Superior, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":3.099},"FuelRadarDash":{"standard":3.199}},"terminal":{"wholesale":2.2582,"market":"Superior, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":3.099},"FuelRadarDash":{"standard":3.099}},"terminal":{"wholesale":2.2857,"market":"Superior, WI","product":"ULC10"}}
     },
     "55131": {
       "2026-11-17": {"terminal":{"wholesale":2.2492,"market":"Milwaukee, WI","product":"87RE10"},"quotes":{"Kwik Trip":{"standard":3.399}}},
@@ -2000,7 +2066,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":2.799},"GasBuddy":{"standard":2.94},"FuelRadarDash":{"standard":2.799}},"terminal":{"wholesale":2.1691,"market":"Milwaukee, WI","product":"87RE10"}},
       "2026-12-15": {"quotes":{"GasBuddy":{"standard":2.94},"Kwik Trip":{"standard":2.779},"FuelRadarDash":{"standard":2.779}},"terminal":{"wholesale":2.0809,"market":"Milwaukee, WI","product":"87RE10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.759},"FuelRadarDash":{"standard":2.759}},"terminal":{"wholesale":2.0715,"market":"Milwaukee, WI","product":"87RE10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.759},"FuelRadarDash":{"standard":2.759}},"terminal":{"wholesale":2.1523,"market":"Milwaukee, WI","product":"87RE10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.759},"FuelRadarDash":{"standard":2.759}},"terminal":{"wholesale":2.1523,"market":"Milwaukee, WI","product":"87RE10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":2.719},"FuelRadarDash":{"standard":2.759}},"terminal":{"wholesale":2.2169,"market":"Milwaukee, WI","product":"87RE10"}}
     },
     "55133": {
       "2026-11-17": {"terminal":{"wholesale":2.2492,"market":"Milwaukee, WI","product":"87RE10"},"quotes":{"Kwik Trip":{"standard":3.239}}},
@@ -2030,7 +2097,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":2.819},"GasBuddy":{"standard":2.84,"cash":2.95},"FuelRadarDash":{"standard":2.819,"member":2.819}},"terminal":{"wholesale":2.1691,"market":"Milwaukee, WI","product":"87RE10"}},
       "2026-12-15": {"quotes":{"GasBuddy":{"standard":2.81,"member":2.86},"Kwik Trip":{"standard":2.819},"FuelRadarDash":{"standard":2.819,"member":2.819}},"terminal":{"wholesale":2.0809,"market":"Milwaukee, WI","product":"87RE10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.819},"FuelRadarDash":{"standard":2.819,"member":2.819}},"terminal":{"wholesale":2.0715,"market":"Milwaukee, WI","product":"87RE10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.819},"FuelRadarDash":{"standard":2.819,"member":2.819}},"terminal":{"wholesale":2.1523,"market":"Milwaukee, WI","product":"87RE10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.819},"FuelRadarDash":{"standard":2.819,"member":2.819}},"terminal":{"wholesale":2.1523,"market":"Milwaukee, WI","product":"87RE10"}},
+      "2026-12-18": {"quotes":{"GasBuddy":{"standard":2.79},"Kwik Trip":{"standard":2.799},"FuelRadarDash":{"standard":2.819,"member":2.819}},"terminal":{"wholesale":2.2169,"market":"Milwaukee, WI","product":"87RE10"}}
     },
     "55135": {
       "2026-11-17": {"terminal":{"wholesale":2.3449,"market":"Junction City, WI","product":"ULC10"},"quotes":{"Kwik Trip":{"standard":3.499}}},
@@ -2060,7 +2128,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":2.969},"FuelRadarDash":{"standard":2.969}},"terminal":{"wholesale":2.2468,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":2.969},"FuelRadarDash":{"standard":2.969}},"terminal":{"wholesale":2.1408,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.949},"FuelRadarDash":{"standard":2.949}},"terminal":{"wholesale":2.1331,"market":"Junction City, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.949},"FuelRadarDash":{"standard":2.949}},"terminal":{"wholesale":2.2148,"market":"Junction City, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.949},"FuelRadarDash":{"standard":2.949}},"terminal":{"wholesale":2.2148,"market":"Junction City, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":2.929},"FuelRadarDash":{"standard":2.949}},"terminal":{"wholesale":2.2797,"market":"Junction City, WI","product":"ULC10"}}
     },
     "55137": {
       "2026-11-17": {"terminal":{"wholesale":2.3051,"market":"Waupun, WI","product":"ULC10"},"quotes":{"Kwik Trip":{"standard":3.689}}},
@@ -2090,7 +2159,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":3.079},"FuelRadarDash":{"standard":3.079}},"terminal":{"wholesale":2.2063,"market":"Waupun, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.1173,"market":"Waupun, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.1069,"market":"Waupun, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.1941,"market":"Waupun, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.1941,"market":"Waupun, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":2.999},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.2609,"market":"Waupun, WI","product":"ULC10"}}
     },
     "55139": {
       "2026-11-17": {"terminal":{"wholesale":2.3051,"market":"Waupun, WI","product":"ULC10"},"quotes":{"Kwik Trip":{"standard":3.399}}},
@@ -2120,7 +2190,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":2.979},"GasBuddy":{"standard":2.97},"FuelRadarDash":{"standard":2.979}},"terminal":{"wholesale":2.2063,"market":"Waupun, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"GasBuddy":{"standard":2.96},"Kwik Trip":{"standard":2.979},"FuelRadarDash":{"standard":2.979}},"terminal":{"wholesale":2.1173,"market":"Waupun, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.959},"GasBuddy":{"standard":2.94},"FuelRadarDash":{"standard":2.959}},"terminal":{"wholesale":2.1069,"market":"Waupun, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.949},"FuelRadarDash":{"standard":2.949}},"terminal":{"wholesale":2.1941,"market":"Waupun, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.949},"FuelRadarDash":{"standard":2.949}},"terminal":{"wholesale":2.1941,"market":"Waupun, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"GasBuddy":{"standard":2.95},"Kwik Trip":{"standard":2.939},"FuelRadarDash":{"standard":2.949}},"terminal":{"wholesale":2.2609,"market":"Waupun, WI","product":"ULC10"}}
     },
     "55141": {
       "2026-11-17": {"terminal":{"wholesale":2.3449,"market":"Junction City, WI","product":"ULC10"},"quotes":{"Kwik Trip":{"standard":3.649}}},
@@ -2150,7 +2221,8 @@
       "2026-12-14": {"quotes":{"Kwik Trip":{"standard":3.039},"FuelRadarDash":{"standard":3.039}},"terminal":{"wholesale":2.2468,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-15": {"quotes":{"Kwik Trip":{"standard":3.019},"FuelRadarDash":{"standard":3.019}},"terminal":{"wholesale":2.1408,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-16": {"quotes":{"Kwik Trip":{"standard":2.979},"FuelRadarDash":{"standard":2.999}},"terminal":{"wholesale":2.1331,"market":"Junction City, WI","product":"ULC10"}},
-      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.979},"FuelRadarDash":{"standard":2.979}},"terminal":{"wholesale":2.2148,"market":"Junction City, WI","product":"ULC10"}}
+      "2026-12-17": {"quotes":{"Kwik Trip":{"standard":2.979},"FuelRadarDash":{"standard":2.979}},"terminal":{"wholesale":2.2148,"market":"Junction City, WI","product":"ULC10"}},
+      "2026-12-18": {"quotes":{"Kwik Trip":{"standard":2.959},"FuelRadarDash":{"standard":2.959}},"terminal":{"wholesale":2.2797,"market":"Junction City, WI","product":"ULC10"}}
     }
   }
 }
