@@ -1,0 +1,28 @@
+{
+  "attemptedAt": "2026-12-22T03:50:12.411Z",
+  "sources": {
+    "7-Eleven": {
+      "ok": true
+    },
+    "AXXIS": {
+      "ok": true
+    },
+    "Costco via FuelRadarDash": {
+      "ok": true
+    },
+    "FuelRadarDash": {
+      "ok": true
+    },
+    "GasBuddy": {
+      "ok": false,
+      "error": "GasBuddy collector failed: locator.fill: Timeout 30000ms exceeded."
+    },
+    "GasWiser": {
+      "ok": false,
+      "error": "No GasWiser city pages could be verified."
+    },
+    "Kwik Trip": {
+      "ok": true
+    }
+  }
+}
