@@ -13,6 +13,8 @@ h1 { font-size: clamp(1.75rem, 2.7vw, 2.125rem); }
 .topbar nav, .topbar nav .text-button, .state-tag { font-size: .875rem; }
 .preview-tag, .eyebrow, .county-location { font-size: .75rem; letter-spacing: .07em; }
 .page-heading p, .source-notice p, .source-notice button { font-size: .875rem; }
+.source-text { flex: 1; min-width: 0; }
+#source-outage { font-weight: 600; margin-top: 2px; }
 .snapshot strong, .summary-card div > span { font-size: .875rem; }
 .snapshot small, .summary-card small, .summary-card em { font-size: .8125rem; }
 .summary-card small { display: block; max-width: none; }
@@ -64,6 +66,7 @@ dialog p, dialog li, .formula, .delivery-setting { font-size: .9375rem; }
   .coverage-card strong { white-space: normal; }
   .source-notice { flex-wrap: wrap; }
   .source-notice p { min-width: 0; }
+  .source-text { flex-basis: calc(100% - 24px); }
   .source-notice button { margin-left: 24px; padding: 3px 0; }
   .segmented button { white-space: normal; line-height: 1.25; }
   .map-options { display: none; }

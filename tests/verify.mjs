@@ -36,6 +36,7 @@ const costco = await data('costco-prices.json');
 assert.ok(costco.stations.length > 0 && costco.stations.every(s => s.membership && s.source === 'FuelRadarDash' && s.timeBasis === 'published'));
 assert.deepEqual(embedded['data/costco-prices.json'],costco);
 assert.deepEqual(embedded['data/gaswiser-prices.json'],await data('gaswiser-prices.json'));
+assert.deepEqual(embedded['data/seven-eleven-prices.json'],await data('seven-eleven-prices.json'));
 assert.deepEqual(embedded['data/history.json'],await data('history.json'));
 assert.deepEqual(embedded['data/station-locations.json'],await data('station-locations.json'));
 assert.ok(!bundle.includes('basemaps.cartocdn.com'));
@@ -64,6 +65,7 @@ field.oninput({target:{value:'-5'}});assert.equal(deliveryState.delivery,.075);
 field.oninput({target:{value:'2.5'}});assert.equal(costFloor(2.278,deliveryState.delivery).price,3.075);
 
 const fields = new Map();
+let status = {attemptedAt:'2026-11-23T16:40:00Z', sources:{GasBuddy:{ok:false}, GasWiser:{ok:true}, AXXIS:{ok:false}}};
 let currentQuote = {...station, observedAt:'2026-11-23T15:00:00Z'};
 const priceContext = vm.createContext({
   eligible, floorFor, fresh, sourceTime, inside, createLocationLookup, hasLocation, unpricedLocations, AbortSignal, Intl, countiesFixture:counties,
@@ -75,6 +77,7 @@ const priceContext = vm.createContext({
   fetch:async (url, options) => {
     assert.equal(options.cache, 'no-cache');
     if (url === 'data/published-prices.json') throw Error('Temporary network failure');
+    if (url === 'data/refresh-status.json') return new Response(JSON.stringify(status));
     const content = url === 'data/terminals.json' ? {reports} :
       {stations:url === 'data/fallback.json' ? [currentQuote] : []};
     return new Response(JSON.stringify(content));
@@ -88,8 +91,12 @@ vm.runInContext(app.replace(/^import .+;\n/gm,'').replace(/\ninit\(\);\s*$/,'') 
 `, priceContext);
 await vm.runInContext('refreshDisplayedPrices()', priceContext);
 assert.equal(fields.get('summary-low').textContent, '$3.499');
+assert.equal(fields.get('source-outage').hidden, false);
+assert.match(fields.get('source-outage').textContent, /^Unavailable at the last update \(Nov 23, 10:40 AM CT\): GasBuddy\. /);
+status = {...status, sources:{GasBuddy:{ok:true}}};
 currentQuote = {...currentQuote, price:3.199, observedAt:'2026-11-23T16:30:00Z'};
 await vm.runInContext('refreshDisplayedPrices()', priceContext);
 assert.equal(fields.get('summary-low').textContent, '$3.199');
+assert.equal(fields.get('source-outage').hidden, true);
 assert.match(fields.get('summary-low-place').textContent, /10:30 AM CT/);
 console.log('PASS: data import, 72-county geometry, snapshot county assignments, freshness, regional grades, rounding, standalone script syntax, CSV escaping/download wiring, and delivery-cost control.');

@@ -53,7 +53,7 @@ function layerStyle(feature){const c=counties.find(c=>c.id===feature.id),rows=st
     opacity: detail ? (selected ? .65 : .3) : 1,
   };}
 function countyTooltip(c){const rows=stationsFor(c.id),floor=estimate(c);return `<b>${esc(c.name)} County</b><br>Lowest available: ${money(rows[0]?.price)}<br>Estimated minimum: ${money(floor?.price)}${floor?.stale?' · stale':''}<br><span style="color:#78877d">${rows.length} fresh quotes · click to explore</span>`;}
-function renderSummary(){const rows=currentRows,coverage=new Set(rows.map(s=>s.countyFips)).size;const middle=Math.floor(rows.length/2),median=rows.length?(rows.length%2?rows[middle].price:(rows[middle-1].price+rows[middle].price)/2):null;const prices=counties.map(c=>estimate(c)).filter(f=>f&&!f.stale).map(f=>f.price);$('summary-low').textContent=money(rows[0]?.price);$('summary-low-place').textContent=rows.length?`${rows[0].city} · ${rows[0].source}${rows[0].membership?' · Member price':''} · ${fmtDate(sourceTime(rows[0]))} CT`:'No fresh quotes for selected sources';$('summary-median').textContent=money(median);$('summary-floor').textContent=prices.length?`$${Math.min(...prices).toFixed(2)}–${Math.max(...prices).toFixed(2)}`:'—';$('summary-coverage').innerHTML=`${coverage} <em>/ 72 counties</em>`;$('summary-stations').textContent=`${rows.length.toLocaleString()} fresh station quotes · regular 87`;const sources = [...new Set(rows.map(row => row.source === 'Kwik Trip' ? 'Kwik Trip direct' : row.source))];
+function renderSummary(){const rows=currentRows,coverage=new Set(rows.map(s=>s.countyFips)).size;const middle=Math.floor(rows.length/2),median=rows.length?(rows.length%2?rows[middle].price:(rows[middle-1].price+rows[middle].price)/2):null;const prices=counties.map(c=>estimate(c)).filter(f=>f&&!f.stale).map(f=>f.price);$('summary-low').textContent=money(rows[0]?.price);$('summary-low-place').textContent=rows.length?`${rows[0].city} · ${rows[0].source}${rows[0].membership?' · Member price':''} · ${fmtDate(sourceTime(rows[0]))} CT`:'No fresh quotes for selected sources';$('summary-median').textContent=money(median);$('summary-floor').textContent=prices.length?`$${Math.min(...prices).toFixed(2)}–${Math.max(...prices).toFixed(2)}`:'—';$('summary-coverage').innerHTML=`${coverage} <em>/ 72 counties</em>`;$('summary-stations').textContent=`${rows.length.toLocaleString()} fresh station quotes · regular 87`;const sources = [...new Set(rows.map(row => ({'Kwik Trip':'Kwik Trip direct', '7-Eleven':'7-Eleven and Speedway'})[row.source] ?? row.source))];
 $('source-message').textContent = rows.length
   ? `${sources.join(' + ')} · Regular prices in ${coverage} of 72 counties`
   : 'No recent station prices are available for the selected sources.';
@@ -158,6 +158,8 @@ const priceFiles = {
   published: 'data/published-prices.json',
   costco: 'data/costco-prices.json',
   gaswiser: 'data/gaswiser-prices.json',
+  sevenEleven: 'data/seven-eleven-prices.json',
+  status: 'data/refresh-status.json',
   history: 'data/history.json',
 };
 let snapshots;
@@ -176,12 +178,30 @@ async function readPriceSnapshots(previous) {
   return Object.fromEntries(entries);
 }
 
-function applyPriceSnapshots({terminals:terminalData, gas:gasSnapshot, fallback, published, costco, gaswiser, history}) {
+const priceSourceNames = {
+  GasBuddy: 'GasBuddy',
+  'Kwik Trip': 'Kwik Trip',
+  '7-Eleven': '7-Eleven and Speedway',
+  FuelRadarDash: 'FuelRadarDash for Kwik Trip',
+  'Costco via FuelRadarDash': 'FuelRadarDash for Costco',
+  GasWiser: 'GasWiser',
+};
+
+function renderOutages(status) {
+  const names = Object.keys(priceSourceNames).filter(source => status.sources?.[source]?.ok === false).map(source => priceSourceNames[source]);
+  $('source-outage').hidden = !names.length;
+  $('source-outage').textContent = names.length
+    ? `Unavailable at the last update (${fmtDate(status.attemptedAt)} CT): ${names.join(', ')}. Earlier prices keep their original times and drop off after 24 hours.`
+    : '';
+}
+
+function applyPriceSnapshots({terminals:terminalData, gas:gasSnapshot, fallback, published, costco, gaswiser, sevenEleven, status, history}) {
   countyHistoryData = history.counties ?? {};
+  renderOutages(status);
   reports = terminalData.reports;
   const gasRows = [...archivedStations, ...(gasSnapshot.stations ?? [])].filter(station => station.source === 'GasBuddy');
   const byID = new Map();
-  for (const station of [...gasRows, ...(fallback.stations ?? []), ...(published.stations ?? []), ...(costco.stations ?? []), ...(gaswiser.stations ?? [])]) {
+  for (const station of [...gasRows, ...(fallback.stations ?? []), ...(published.stations ?? []), ...(costco.stations ?? []), ...(gaswiser.stations ?? []), ...(sevenEleven.stations ?? [])]) {
     let county = counties.find(candidate => candidate.id === station.countyFips);
     if (!county && Number.isFinite(station.lat) && Number.isFinite(station.lng)) {
       county = counties.find(candidate => inside([station.lng, station.lat], candidate.feature.geometry));
@@ -198,7 +218,7 @@ function applyPriceSnapshots({terminals:terminalData, gas:gasSnapshot, fallback,
   allStations = [...byID.values()];
   // Use collected station locations as county label positions when available.
   for(const c of counties){const locations=allStations.filter(s=>s.countyFips===c.id&&fresh(s)&&Number.isFinite(s.lat)&&Number.isFinite(s.lng));c.labelCenter=locations.length?{lat:locations.reduce((n,s)=>n+s.lat,0)/locations.length,lng:locations.reduce((n,s)=>n+s.lng,0)/locations.length}:c.center;}
-  $('source-details').innerHTML=`<div class="source-fact"><b>GasBuddy · ${allStations.filter(s=>s.source==='GasBuddy'&&fresh(s)).length} fresh reports</b><small>${gasSnapshot.latestDaneFuelAt?`Dane County refreshed ${fmtDate(gasSnapshot.latestDaneFuelAt)} CT from Dane Fuel. `:''}The paginated search uses GasBuddy’s posted times. County-page samples use relative report ages. Statewide search locations are matched by address.</small></div><div class="source-fact"><b>Kwik Trip direct · ${fallback.stations?.length||0} quotes in ${new Set((fallback.stations||[]).map(s=>s.countyFips)).size} counties</b><small>${fallback.retrievedAt?'Retrieved '+fmtDate(fallback.retrievedAt)+' CT. ':''}Regular-87 quotes from the public first-party store service. Price-change timestamps and explicit payment terms are not supplied. This is one brand, not a market-wide survey.</small></div><div class="source-fact"><b>FuelRadarDash · ${published.stations.length} Kwik Trip-family and ${costco.stations.length} Costco listings</b><small>${published.publishedAt?fmtDate(published.publishedAt)+' CT. ':''}Regular prices matched to station locations. Costco prices require membership. The publisher provides snapshot times. Individual price times are unavailable.</small></div><div class="source-fact"><b>GasWiser · ${gaswiser.stations.filter(s=>fresh(s)).length} fresh reports</b><small>Individual update times from public city listings. Coverage varies by city.</small></div><div class="source-fact"><b>AXXIS · ${reports.length} quoted terminal markets</b><small>${terminalData.retrievedAt?'Retrieved '+fmtDate(terminalData.retrievedAt)+' CT. ':''}Report dates are displayed per county; refreshing the page does not make the source data newer.</small></div>`;
+  $('source-details').innerHTML=`<div class="source-fact"><b>GasBuddy · ${allStations.filter(s=>s.source==='GasBuddy'&&fresh(s)).length} fresh reports</b><small>${gasSnapshot.latestDaneFuelAt?`Dane County refreshed ${fmtDate(gasSnapshot.latestDaneFuelAt)} CT from Dane Fuel. `:''}The paginated search uses GasBuddy’s posted times. County-page samples use relative report ages. Statewide search locations are matched by address.</small></div><div class="source-fact"><b>Kwik Trip direct · ${fallback.stations?.length||0} quotes in ${new Set((fallback.stations||[]).map(s=>s.countyFips)).size} counties</b><small>${fallback.retrievedAt?'Retrieved '+fmtDate(fallback.retrievedAt)+' CT. ':''}Regular-87 quotes from the public first-party store service. Price-change timestamps and explicit payment terms are not supplied. This is one brand, not a market-wide survey.</small></div><div class="source-fact"><b>7-Eleven and Speedway · ${(sevenEleven.stations ?? []).filter(s=>fresh(s)).length} fresh quotes</b><small>${sevenEleven.retrievedAt?'Retrieved '+fmtDate(sevenEleven.retrievedAt)+' CT. ':''}Regular prices from the chain’s own store search. Price-change times are not supplied.</small></div><div class="source-fact"><b>FuelRadarDash · ${published.stations.length} Kwik Trip-family and ${costco.stations.length} Costco listings</b><small>${published.publishedAt?fmtDate(published.publishedAt)+' CT. ':''}Regular prices matched to station locations. Costco prices require membership. The publisher provides snapshot times. Individual price times are unavailable.</small></div><div class="source-fact"><b>GasWiser · ${gaswiser.stations.filter(s=>fresh(s)).length} fresh reports</b><small>Individual update times from public city listings. Coverage varies by city.</small></div><div class="source-fact"><b>AXXIS · ${reports.length} quoted terminal markets</b><small>${terminalData.retrievedAt?'Retrieved '+fmtDate(terminalData.retrievedAt)+' CT. ':''}Report dates are displayed per county; refreshing the page does not make the source data newer.</small></div>`;
 }
 
 async function refreshDisplayedPrices() {

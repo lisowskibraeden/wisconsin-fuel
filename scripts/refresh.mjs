@@ -7,6 +7,7 @@ import {normalizePublishedPrices} from './import-published-prices.mjs';
 import {parseStoreDirectory, readCostcoPrices, readPublisherSnapshot, STORE_DIRECTORY} from './source-pages.mjs';
 import {locateSearchReports, statewideSearchAreas} from './gasbuddy-statewide.mjs';
 import {collectGasWiser} from './gaswiser.mjs';
+import {collectSevenEleven} from './seven-eleven.mjs';
 
 const DATA = new URL('../site/data/', import.meta.url);
 const AXXIS = 'https://old.axxispetro.com/download/wisconsin-cta.txt';
@@ -53,7 +54,7 @@ async function readKwikTrip(store, read, counties) {
     membership:false,payment:'unspecified',url};
 }
 
-export async function refresh({data=DATA,fetchResource=fetch,collectGasBuddy=null,collectSearch=null,log=console.log,now=Date.now()}={}) {
+export async function refresh({data=DATA,fetchResource=fetch,collectGasBuddy=null,collectSearch=null,log=console.log,now=Date.now(),searchPause}={}) {
   const attemptedAt = new Date(now).toISOString();
   const readData = async name => JSON.parse(await fs.readFile(new URL(name,data),'utf8'));
   async function write(name,value) {
@@ -62,8 +63,8 @@ export async function refresh({data=DATA,fetchResource=fetch,collectGasBuddy=nul
     await fs.writeFile(temporary,text);
     await fs.rename(temporary,target);
   }
-  async function read(url) {
-    const response = await fetchResource(url,{signal:AbortSignal.timeout(15000)});
+  async function read(url, options) {
+    const response = await fetchResource(url,{...options,signal:AbortSignal.timeout(15000)});
     if (!response.ok) throw Error('HTTP ' + response.status);
     return response.text();
   }
@@ -72,13 +73,17 @@ export async function refresh({data=DATA,fetchResource=fetch,collectGasBuddy=nul
   ].map(readData));
   const counties = countyModels(geo);
   const states = {};
+  // Sources that could not be checked fully, with the reason. The page names them.
+  const unavailable = {};
   let successful = 0;
   async function attempt(source, task) {
     try {
       states[source] = await task();
       successful++;
     } catch (error) {
-      states[source] = 'Preserved prior data. ' + (error.cause?.code || error.message);
+      const reason = error.cause?.code || error.message;
+      unavailable[source] ??= reason;
+      states[source] = 'Preserved prior data. ' + reason;
     }
     log(source + ': ' + states[source]);
   }
@@ -158,6 +163,7 @@ export async function refresh({data=DATA,fetchResource=fetch,collectGasBuddy=nul
       const {rows, updated} = mergeQuotes(direct.stations,stations);
       if (updated) await write('fallback.json',{...direct,attemptedAt,retrievedAt:new Date().toISOString(),
         stations:rows.sort((a,b) => a.id.localeCompare(b.id)),errors:errors.sort((a,b) => a.store.localeCompare(b.store))});
+      if (errors.length > stations.length) unavailable['Kwik Trip'] = errors[0].error;
       const coverage = new Set(stations.map(row => row.countyFips)).size;
       return updated + ' regular quotes in ' + coverage + ' counties. ' + errors.length + ' requests failed.';
     }),
@@ -169,15 +175,18 @@ export async function refresh({data=DATA,fetchResource=fetch,collectGasBuddy=nul
       });
       let pages;
       let searchReports = [];
+      let searchError = 'The statewide search did not run.';
       if (collectSearch) {
         try {
           const search = await collectSearch(statewideSearchAreas(counties,now));
+          searchError = search.stations.length ? null : search.fatal || 'The statewide search returned no reports.';
           if (search.fatal) log('GasBuddy paginated search: ' + search.fatal);
           const locations = await readData('station-locations.json');
           searchReports = await locateSearchReports(search.stations,{locations:locations.stations,
             known:[...gas.stations,...direct.stations,...published.stations],locationCache,counties,read,now:Date.now()});
           log(`GasBuddy paginated search: ${searchReports.length} fresh, located reports in ${new Set(searchReports.map(row => row.countyFips)).size} counties.`);
         } catch (error) {
+          searchError = error.message;
           log('GasBuddy paginated search unavailable. ' + error.message);
         }
       }
@@ -191,6 +200,8 @@ export async function refresh({data=DATA,fetchResource=fetch,collectGasBuddy=nul
         }
       }
       const eligiblePages = (pages?.stations || []).filter(row => fresh(row,Date.now()));
+      // Dane Fuel's export covers one county. It does not stand in for the statewide search.
+      if (searchError && !eligiblePages.length) unavailable.GasBuddy = searchError;
       if (!eligiblePages.length && !dane.rows.length && !searchReports.length) throw Error('No valid GasBuddy station reports were available.');
       const daneRows = dane.rows.map(row => ({...row, ...cachedStationLocation(row, locationCache, counties)}));
       const {rows, updated} = mergeQuotes(gas.stations,[...eligiblePages,...daneRows,...searchReports]);
@@ -240,7 +251,21 @@ export async function refresh({data=DATA,fetchResource=fetch,collectGasBuddy=nul
       }
       return `${updated} newer reports in ${current.checked} checked cities.`;
     }),
+    attempt('7-Eleven', async () => {
+      const previous = await readData('seven-eleven-prices.json').catch(error => {
+        if (error.code !== 'ENOENT') throw error;
+        return {stations:[]};
+      });
+      const current = await collectSevenEleven(read,counties,{pause:searchPause});
+      if (current.error) unavailable['7-Eleven'] = current.error;
+      const {rows,updated} = mergeQuotes(previous.stations,current.stations);
+      if (updated) await write('seven-eleven-prices.json',{source:'7-Eleven',retrievedAt:new Date().toISOString(),
+        stations:rows.sort((a,b) => a.id.localeCompare(b.id))});
+      return `${updated} 7-Eleven and Speedway quotes.` + (current.error ? ' A search failed. ' + current.error : '');
+    }),
   ]);
+  await write('refresh-status.json',{attemptedAt,sources:Object.fromEntries(Object.keys(states).sort().map(source =>
+    [source,unavailable[source] ? {ok:false,error:unavailable[source].split('\n')[0].slice(0,250)} : {ok:true}]))});
   return {states,successful};
 }
 

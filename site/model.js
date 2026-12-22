@@ -1,4 +1,4 @@
-import {addressCityKey} from './locations.js';
+import {addressCityKey, brandKey, hasLocation} from './locations.js';
 
 export const RFG = new Set(['Kenosha','Milwaukee','Ozaukee','Racine','Washington','Waukesha']);
 export const MARKETS = [
@@ -16,6 +16,14 @@ export function fresh(s,now=Date.now(),maxAge=24) {
   const t=Date.parse(sourceTime(s));
   return s.state==='WI' && s.fuel==='regular' && Number.isFinite(s.price) && s.price>=.5 && s.price<=20 && Number.isFinite(t) && t<=now+300000 && now-t<=maxAge*3600000;
 }
+const houseNumber = station => station.address?.match(/^\s*(\d+)/)?.[1];
+// Sources spell the same address differently. Position alone is not enough to match stores:
+// two Kwik Trips face each other on Fish Hatchery Road in Madison.
+export function sameStore(a,b) {
+  if (!houseNumber(a) || houseNumber(a) !== houseNumber(b) || !brandKey(a) || brandKey(a) !== brandKey(b)) return false;
+  if (hasLocation(a) && hasLocation(b)) return distance(a,b) <= .3;
+  return a.countyFips === b.countyFips && addressCityKey('',a.city) === addressCityKey('',b.city);
+}
 export function eligible(stations,{now=Date.now(),source='available',members=false,cash=false,query=''}={}) {
   const selected=stations.filter(s=>fresh(s,now) && (source==='available'||s.source===source) && (members||!s.membership) && (cash||s.payment!=='cash') && (!query||`${s.name} ${s.city} ${s.address} ${s.county}`.toLowerCase().includes(query.toLowerCase())));
   const unique=new Map();
@@ -29,7 +37,14 @@ export function eligible(stations,{now=Date.now(),source='available',members=fal
       unique.set(key, station);
     }
   }
-  return [...unique.values()].sort((a,b)=>a.price-b.price);
+  const kept = new Map();
+  for (const station of [...unique.values()].sort((a,b) => sourceRank(b) - sourceRank(a) ||
+      Date.parse(sourceTime(b)) - Date.parse(sourceTime(a)))) {
+    const key = `${brandKey(station)}|${houseNumber(station) ?? station.id}`;
+    const matches = kept.get(key) ?? [];
+    if (!matches.some(other => sameStore(other,station))) kept.set(key,[...matches,station]);
+  }
+  return [...kept.values()].flat().sort((a,b)=>a.price-b.price);
 }
 export function parseTerminals(text) {
   const reports=[];

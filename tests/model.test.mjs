@@ -23,5 +23,13 @@ test('the lowest price uses the newest direct or reported quote per station', ()
   assert.equal(eligible([{...station,membership:true}],{now}).length,0);
   assert.equal(eligible([{...station,payment:'cash'}],{now}).length,0);
 });
+test('one store listed under two spellings appears once, using the newer quote', () => {
+  const direct={...station,id:'kt',name:'KWIK TRIP #965',address:'2402 W BROADWAY',city:'MONONA',lat:43.046,lng:-89.34,source:'Kwik Trip',timeBasis:'retrieved'};
+  const report={...station,id:'2',name:'Kwik Trip',address:'2402 West Broadway Rd',city:'Madison',lat:43.0461,lng:-89.3403};
+  assert.deepEqual(eligible([report,direct],{now}).map(s=>s.id),['kt']);
+  const newer={...report,reportedAt:'2026-11-18T01:45:00Z'};
+  assert.deepEqual(eligible([newer,direct],{now}).map(s=>s.id),['2']);
+  for (const other of [{name:'Shell'},{address:'2538 W Broadway'},{lat:43.2}]) assert.equal(eligible([{...report,...other},direct],{now}).length,2);
+});
 test('signals compare the low quote; no signal without fresh sources',()=>{const floor={price:3.2,stale:false};assert.equal(compare([station],floor,now).kind,'room');assert.equal(compare([{...station,price:3.28}],floor,now).kind,'near');assert.equal(compare([{...station,price:3.35}],floor,now).kind,'room');assert.equal(compare([{...station,price:3.3}],floor,now).kind,'watch');assert.equal(compare([station],{...floor,stale:true},now).kind,'unknown');assert.equal(compare([],floor,now).gap,null);});
 test('county geometry includes Wisconsin stations and excludes outside points',()=>{assert.equal(counties.length,72);assert.equal(inside([-89.4012,43.0731],counties.find(c=>c.name==='Dane').feature.geometry),true);assert.equal(inside([-87.63,41.88],counties.find(c=>c.name==='Dane').feature.geometry),false);});

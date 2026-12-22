@@ -126,6 +126,50 @@ test('round-trip refresh preserves failed sources and old stations while recordi
   for (const [file, before] of beforeFailure) assert.equal(await fs.readFile(new URL(file,data),'utf8'),before);
 });
 
+test('a GasBuddy outage keeps other brands on the map and is recorded for the page',async t => {
+  const folder = await fs.mkdtemp(path.join(os.tmpdir(),'wi-fuel-outage-'));
+  t.after(() => fs.rm(folder,{recursive:true,force:true}));
+  const data = pathToFileURL(folder + '/');
+  const seed = (file,value) => fs.writeFile(new URL(file,data),JSON.stringify(value));
+  const read = async file => JSON.parse(await fs.readFile(new URL(file,data),'utf8'));
+  const report = {...gasReport,name:'Shell',lat:43.07,lng:-89.39,reportedAt:'2026-11-22T10:00:00.000Z'};
+  const expired = {...report,id:'11',address:'99 OLD RD',reportedAt:date};
+  await fs.copyFile(new URL('../site/data/counties.geojson',import.meta.url),new URL('counties.geojson',data));
+  await Promise.all([
+    seed('terminals.json',{reports:[]}), seed('station-locations.json',{stations:[]}), seed('fallback.json',{stations:[first]}),
+    seed('gasbuddy-current.json',{stations:[expired,report],retrievedAt:date}), seed('published-prices.json',{stations:[],publishedAt:date}),
+  ]);
+  const store = {id:46052,brand:{slug:'speedway'},address:'2810 Fish Hatchery Road',city:'Fitchburg',state:'WI',lat:43.03,lon:-89.42,
+    fuel_data:{grades:[{abbr:'RUL',price:2959}]}};
+  const daneReport = {...report,id:'12',address:'5 DANE ST',price:3.1};
+  const run = daneStations => refresh({data,now,log:() => {},searchPause:0,
+    collectSearch:async () => ({stations:[],fatal:'Search landing unavailable: page HTTP 403'}),
+    fetchResource:async (url,options) => {
+      if (url.includes('7-eleven.com')) {
+        assert.equal(options.method,'POST');
+        return Response.json({results:[store]});
+      }
+      if (url.includes('dane-fuel')) return Response.json({stations:daneStations});
+      return new Response(null,{status:503});
+    }});
+
+  await run([]);
+  const gas = (await read('gasbuddy-current.json')).stations, chain = (await read('seven-eleven-prices.json')).stations;
+  assert.deepEqual(gas,[expired,report]);
+  assert.deepEqual(chain.map(row => [row.name,row.price]),[['Speedway',2.959]]);
+  assert.deepEqual(eligible(gas,{now}).map(row => row.id),['10']);
+  const {attemptedAt,sources} = await read('refresh-status.json');
+  assert.equal(attemptedAt,new Date(now).toISOString());
+  assert.deepEqual(sources.GasBuddy,{ok:false,error:'Search landing unavailable: page HTTP 403'});
+  assert.deepEqual(sources['7-Eleven'],{ok:true});
+  assert.equal(sources['Kwik Trip'].ok,false);
+
+  // Dane Fuel's export adds one county, but the statewide search was still unavailable.
+  await run([daneReport]);
+  assert.deepEqual((await read('gasbuddy-current.json')).stations.map(row => row.id),['10','11','12']);
+  assert.equal((await read('refresh-status.json')).sources.GasBuddy.ok,false);
+});
+
 test('publisher refuses to combine pages from different updates',async () => {
   const read = async url => publishedMarkup(
     url.endsWith('/page/2/') ? 'Nov 22, 2026, 08:19 AM EST' : 'Nov 22, 2026, 08:21 AM EST',
