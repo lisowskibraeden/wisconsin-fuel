@@ -1,5 +1,5 @@
 {
-  "attemptedAt": "2026-12-22T21:40:44.952Z",
+  "attemptedAt": "2026-12-23T21:32:00.958Z",
   "sources": {
     "7-Eleven": {
       "ok": true
@@ -8,14 +8,15 @@
       "ok": true
     },
     "Costco via FuelRadarDash": {
-      "ok": true
+      "ok": false,
+      "error": "The publisher page is missing its dated station table."
     },
     "FuelRadarDash": {
-      "ok": true
+      "ok": false,
+      "error": "The publisher page is missing its dated station table."
     },
     "GasBuddy": {
-      "ok": false,
-      "error": "GasBuddy collector failed: Search landing unavailable: page HTTP 403, prices HTTP none, Just a moment..."
+      "ok": true
     },
     "GasWiser": {
       "ok": false,
