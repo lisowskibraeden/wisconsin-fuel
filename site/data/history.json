@@ -44,7 +44,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.999}},"terminal":{"wholesale":2.2586,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"GasBuddy":{"standard":2.94},"Kwik Trip":{"standard":2.999}},"terminal":{"wholesale":2.2282,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.899}},"terminal":{"wholesale":2.2594,"market":"Junction City, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.899}},"terminal":{"wholesale":2.215,"market":"Junction City, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.899}},"terminal":{"wholesale":2.215,"market":"Junction City, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.899}}}
     },
     "55003": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.49}}},
@@ -89,7 +90,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.849}},"terminal":{"wholesale":2.2158,"market":"Superior, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.819}},"terminal":{"wholesale":2.1839,"market":"Superior, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":3.019},"GasBuddy":{"standard":2.99}},"terminal":{"wholesale":2.222,"market":"Superior, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":3.019}},"terminal":{"wholesale":2.1919,"market":"Superior, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":3.019}},"terminal":{"wholesale":2.1919,"market":"Superior, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.819}}}
     },
     "55005": {
       "2026-11-17": {"terminal":{"wholesale":2.2791,"market":"Chippewa Falls, WI","product":"ULC10"},"quotes":{"GasBuddy":{"standard":3.39},"Kwik Trip":{"standard":3.299}}},
@@ -133,7 +135,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.799}},"terminal":{"wholesale":2.2195,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.799}},"terminal":{"wholesale":2.1859,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.799},"GasBuddy":{"standard":2.79}},"terminal":{"wholesale":2.2226,"market":"Chippewa Falls, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.89},"Kwik Trip":{"standard":2.799}},"terminal":{"wholesale":2.1858,"market":"Chippewa Falls, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.89},"Kwik Trip":{"standard":2.799}},"terminal":{"wholesale":2.1858,"market":"Chippewa Falls, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.849}}}
     },
     "55007": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.99}}},
@@ -209,7 +212,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.899},"GasBuddy":{"standard":2.87}},"terminal":{"wholesale":2.3439,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"GasBuddy":{"standard":2.85,"member":2.85},"Kwik Trip":{"standard":2.899}},"terminal":{"wholesale":2.3272,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.859}},"terminal":{"wholesale":2.3606,"market":"Green Bay, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.859}},"terminal":{"wholesale":2.315,"market":"Green Bay, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.859},"GasBuddy":{"standard":2.86}},"terminal":{"wholesale":2.315,"market":"Green Bay, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"GasBuddy":{"standard":2.85},"Kwik Trip":{"standard":2.859}}}
     },
     "55011": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.59}}},
@@ -254,7 +258,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.999}},"terminal":{"wholesale":2.1429,"market":"Rochester, MN","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.999}},"terminal":{"wholesale":2.1233,"market":"Rochester, MN","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.999}},"terminal":{"wholesale":2.1603,"market":"Rochester, MN","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.999}},"terminal":{"wholesale":2.1298,"market":"Rochester, MN","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.999}},"terminal":{"wholesale":2.1298,"market":"Rochester, MN","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.999}}}
     },
     "55013": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.49}}},
@@ -331,7 +336,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.849}},"terminal":{"wholesale":2.3439,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.849}},"terminal":{"wholesale":2.3272,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.879}},"terminal":{"wholesale":2.3606,"market":"Green Bay, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.99},"Kwik Trip":{"standard":2.849}},"terminal":{"wholesale":2.315,"market":"Green Bay, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.99},"Kwik Trip":{"standard":2.849}},"terminal":{"wholesale":2.315,"market":"Green Bay, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"GasBuddy":{"standard":2.84},"Kwik Trip":{"standard":2.849}}}
     },
     "55017": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.14}}},
@@ -376,7 +382,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.699}},"terminal":{"wholesale":2.2195,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.699}},"terminal":{"wholesale":2.1859,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.899}},"terminal":{"wholesale":2.2226,"market":"Chippewa Falls, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.94},"Kwik Trip":{"standard":2.699}},"terminal":{"wholesale":2.1858,"market":"Chippewa Falls, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.89},"Kwik Trip":{"standard":2.699}},"terminal":{"wholesale":2.1858,"market":"Chippewa Falls, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"GasBuddy":{"standard":2.79},"Kwik Trip":{"standard":2.799}}}
     },
     "55019": {
       "2026-11-17": {"terminal":{"wholesale":2.2791,"market":"Chippewa Falls, WI","product":"ULC10"},"quotes":{"GasBuddy":{"standard":3.3},"Kwik Trip":{"standard":3.389}}},
@@ -420,7 +427,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.899}},"terminal":{"wholesale":2.2195,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.899}},"terminal":{"wholesale":2.1859,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.899}},"terminal":{"wholesale":2.2226,"market":"Chippewa Falls, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.899}},"terminal":{"wholesale":2.1858,"market":"Chippewa Falls, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.899}},"terminal":{"wholesale":2.1858,"market":"Chippewa Falls, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.899}}}
     },
     "55021": {
       "2026-11-17": {"terminal":{"wholesale":2.278,"market":"Madison, WI","product":"ULC10"},"quotes":{"GasBuddy":{"standard":3.35},"Kwik Trip":{"standard":3.339}}},
@@ -464,7 +472,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.919}},"terminal":{"wholesale":2.2028,"market":"Madison, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.919}},"terminal":{"wholesale":2.1902,"market":"Madison, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.919}},"terminal":{"wholesale":2.2185,"market":"Madison, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.919}},"terminal":{"wholesale":2.1713,"market":"Madison, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.919}},"terminal":{"wholesale":2.1713,"market":"Madison, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.919}}}
     },
     "55023": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.79}}},
@@ -509,7 +518,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.999}},"terminal":{"wholesale":2.1638,"market":"Dubuque, IA","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.999}},"terminal":{"wholesale":2.1458,"market":"Dubuque, IA","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.989}},"terminal":{"wholesale":2.1827,"market":"Dubuque, IA","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.989}},"terminal":{"wholesale":2.1593,"market":"Dubuque, IA","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.989}},"terminal":{"wholesale":2.1593,"market":"Dubuque, IA","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.989}}}
     },
     "55025": {
       "2026-11-01": {"quotes":{"GasBuddy":{"standard":3.99}}},
@@ -560,7 +570,8 @@
       "2026-12-28": {"quotes":{"GasBuddy":{"member":2.89,"standard":2.89,"cash":2.98},"Kwik Trip":{"standard":2.899},"7-Eleven":{"standard":2.899}},"terminal":{"wholesale":2.2028,"market":"Madison, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"GasBuddy":{"member":2.89,"standard":2.89},"Kwik Trip":{"standard":2.899},"7-Eleven":{"standard":2.899}},"terminal":{"wholesale":2.1902,"market":"Madison, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"GasBuddy":{"member":2.89,"standard":2.89},"Kwik Trip":{"standard":2.899},"7-Eleven":{"standard":2.899}},"terminal":{"wholesale":2.2185,"market":"Madison, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"GasBuddy":{"member":2.89,"standard":2.87},"Kwik Trip":{"standard":2.889},"7-Eleven":{"standard":2.899}},"terminal":{"wholesale":2.1713,"market":"Madison, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"GasBuddy":{"member":2.89,"standard":2.87},"Kwik Trip":{"standard":2.889},"7-Eleven":{"standard":2.899}},"terminal":{"wholesale":2.1713,"market":"Madison, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"GasBuddy":{"member":2.89,"standard":2.89},"Kwik Trip":{"standard":2.889},"7-Eleven":{"standard":2.899}}}
     },
     "55027": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.34}}},
@@ -605,7 +616,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.889}},"terminal":{"wholesale":2.2181,"market":"Waupun, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.889}},"terminal":{"wholesale":2.2045,"market":"Waupun, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.889}},"terminal":{"wholesale":2.2332,"market":"Waupun, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.889}},"terminal":{"wholesale":2.178,"market":"Waupun, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.889}},"terminal":{"wholesale":2.178,"market":"Waupun, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.889}}}
     },
     "55029": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.59}}},
@@ -692,7 +704,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.819}},"terminal":{"wholesale":2.2158,"market":"Superior, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"GasBuddy":{"standard":2.81},"Kwik Trip":{"standard":2.809}},"terminal":{"wholesale":2.1839,"market":"Superior, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.969},"GasBuddy":{"standard":2.96}},"terminal":{"wholesale":2.222,"market":"Superior, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.8},"Kwik Trip":{"standard":2.949}},"terminal":{"wholesale":2.1919,"market":"Superior, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.8},"Kwik Trip":{"standard":2.949}},"terminal":{"wholesale":2.1919,"market":"Superior, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.949}}}
     },
     "55033": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.39}}},
@@ -737,7 +750,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.869},"7-Eleven":{"standard":2.869}},"terminal":{"wholesale":2.2195,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.869},"7-Eleven":{"standard":2.869}},"terminal":{"wholesale":2.1859,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.869},"7-Eleven":{"standard":2.869}},"terminal":{"wholesale":2.2226,"market":"Chippewa Falls, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.869},"7-Eleven":{"standard":2.869}},"terminal":{"wholesale":2.1858,"market":"Chippewa Falls, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.869},"7-Eleven":{"standard":2.869}},"terminal":{"wholesale":2.1858,"market":"Chippewa Falls, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.869},"7-Eleven":{"standard":2.869}}}
     },
     "55035": {
       "2026-11-17": {"terminal":{"wholesale":2.2791,"market":"Chippewa Falls, WI","product":"ULC10"},"quotes":{"Kwik Trip":{"standard":3.249}}},
@@ -781,7 +795,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.749}},"terminal":{"wholesale":2.2195,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.749}},"terminal":{"wholesale":2.1859,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.949},"GasBuddy":{"standard":2.79}},"terminal":{"wholesale":2.2226,"market":"Chippewa Falls, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.79},"Kwik Trip":{"standard":2.799}},"terminal":{"wholesale":2.1858,"market":"Chippewa Falls, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.79},"Kwik Trip":{"standard":2.799}},"terminal":{"wholesale":2.1858,"market":"Chippewa Falls, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"GasBuddy":{"standard":2.79},"Kwik Trip":{"standard":2.799}}}
     },
     "55037": {
       "2026-11-17": {"terminal":{"wholesale":2.3917,"market":"Green Bay, WI","product":"ULC10"}},
@@ -855,7 +870,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.779},"7-Eleven":{"standard":2.859},"GasBuddy":{"standard":2.79}},"terminal":{"wholesale":2.2181,"market":"Waupun, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"GasBuddy":{"standard":2.75},"Kwik Trip":{"standard":2.759},"7-Eleven":{"standard":2.859}},"terminal":{"wholesale":2.2045,"market":"Waupun, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.759},"7-Eleven":{"standard":2.859},"GasBuddy":{"standard":2.85}},"terminal":{"wholesale":2.2332,"market":"Waupun, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.74},"Kwik Trip":{"standard":2.749},"7-Eleven":{"standard":2.859}},"terminal":{"wholesale":2.178,"market":"Waupun, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.74},"Kwik Trip":{"standard":2.749},"7-Eleven":{"standard":2.859}},"terminal":{"wholesale":2.178,"market":"Waupun, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.749},"7-Eleven":{"standard":2.859}}}
     },
     "55041": {
       "2026-11-17": {"terminal":{"wholesale":2.3917,"market":"Green Bay, WI","product":"ULC10"}},
@@ -930,7 +946,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.939}},"terminal":{"wholesale":2.1638,"market":"Dubuque, IA","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.939}},"terminal":{"wholesale":2.1458,"market":"Dubuque, IA","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.939}},"terminal":{"wholesale":2.1827,"market":"Dubuque, IA","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.939}},"terminal":{"wholesale":2.1593,"market":"Dubuque, IA","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.939}},"terminal":{"wholesale":2.1593,"market":"Dubuque, IA","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.939}}}
     },
     "55045": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.69}}},
@@ -975,7 +992,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":3.099}},"terminal":{"wholesale":2.2028,"market":"Madison, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"GasBuddy":{"standard":3.09},"Kwik Trip":{"standard":3.099}},"terminal":{"wholesale":2.1902,"market":"Madison, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":3.099}},"terminal":{"wholesale":2.2185,"market":"Madison, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":3.099}},"terminal":{"wholesale":2.1713,"market":"Madison, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":3.099}},"terminal":{"wholesale":2.1713,"market":"Madison, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.999}}}
     },
     "55047": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.59}}},
@@ -1020,7 +1038,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.999}},"terminal":{"wholesale":2.2181,"market":"Waupun, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.999}},"terminal":{"wholesale":2.2045,"market":"Waupun, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.999}},"terminal":{"wholesale":2.2332,"market":"Waupun, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.999}},"terminal":{"wholesale":2.178,"market":"Waupun, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.999}},"terminal":{"wholesale":2.178,"market":"Waupun, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.999}}}
     },
     "55049": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.69}}},
@@ -1065,7 +1084,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":3.099}},"terminal":{"wholesale":2.2028,"market":"Madison, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":3.099}},"terminal":{"wholesale":2.1902,"market":"Madison, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":3.099}},"terminal":{"wholesale":2.2185,"market":"Madison, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":3.099}},"terminal":{"wholesale":2.1713,"market":"Madison, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":3.099}},"terminal":{"wholesale":2.1713,"market":"Madison, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":3.099}}}
     },
     "55051": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.79}}},
@@ -1141,7 +1161,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.849}},"terminal":{"wholesale":2.2586,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.849}},"terminal":{"wholesale":2.2282,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.849}},"terminal":{"wholesale":2.2594,"market":"Junction City, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.799}},"terminal":{"wholesale":2.215,"market":"Junction City, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.799}},"terminal":{"wholesale":2.215,"market":"Junction City, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.799}}}
     },
     "55055": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.43}}},
@@ -1186,7 +1207,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.919},"7-Eleven":{"standard":2.919},"GasBuddy":{"standard":2.99}},"terminal":{"wholesale":2.2028,"market":"Madison, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.919},"7-Eleven":{"standard":2.919}},"terminal":{"wholesale":2.1902,"market":"Madison, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.919},"7-Eleven":{"standard":2.919}},"terminal":{"wholesale":2.2185,"market":"Madison, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.899},"7-Eleven":{"standard":2.919}},"terminal":{"wholesale":2.1713,"market":"Madison, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.899},"7-Eleven":{"standard":2.919}},"terminal":{"wholesale":2.1713,"market":"Madison, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.899},"7-Eleven":{"standard":2.919}}}
     },
     "55057": {
       "2026-11-17": {"terminal":{"wholesale":2.3449,"market":"Junction City, WI","product":"ULC10"},"quotes":{"GasBuddy":{"standard":3.39},"Kwik Trip":{"standard":3.599}}},
@@ -1230,7 +1252,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.849}},"terminal":{"wholesale":2.2586,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"GasBuddy":{"standard":2.83},"Kwik Trip":{"standard":2.849}},"terminal":{"wholesale":2.2282,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.799}},"terminal":{"wholesale":2.2594,"market":"Junction City, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.799}},"terminal":{"wholesale":2.215,"market":"Junction City, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.799}},"terminal":{"wholesale":2.215,"market":"Junction City, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.799}}}
     },
     "55059": {
       "2026-11-17": {"terminal":{"wholesale":2.2492,"market":"Milwaukee, WI","product":"87RE10"},"quotes":{"GasBuddy":{"member":3.14,"standard":3.14},"Kwik Trip":{"standard":3.149}}},
@@ -1274,7 +1297,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.849},"7-Eleven":{"standard":2.899}},"terminal":{"wholesale":2.1823,"market":"Milwaukee, WI","product":"87RE10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.899},"7-Eleven":{"standard":2.899}},"terminal":{"wholesale":2.1705,"market":"Milwaukee, WI","product":"87RE10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.849},"7-Eleven":{"standard":2.849},"GasBuddy":{"standard":2.89}},"terminal":{"wholesale":2.1995,"market":"Milwaukee, WI","product":"87RE10"}},
-      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.84,"cash":2.89,"member":2.84},"Kwik Trip":{"standard":2.849},"7-Eleven":{"standard":2.849}},"terminal":{"wholesale":2.1532,"market":"Milwaukee, WI","product":"87RE10"}}
+      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.83,"cash":2.89,"member":2.84},"Kwik Trip":{"standard":2.849},"7-Eleven":{"standard":2.849}},"terminal":{"wholesale":2.1532,"market":"Milwaukee, WI","product":"87RE10"}},
+      "2027-01-01": {"quotes":{"GasBuddy":{"standard":2.84,"member":2.84},"Kwik Trip":{"standard":2.849},"7-Eleven":{"standard":2.849}}}
     },
     "55061": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.51}}},
@@ -1360,7 +1384,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.949}},"terminal":{"wholesale":2.1429,"market":"Rochester, MN","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.949}},"terminal":{"wholesale":2.1233,"market":"Rochester, MN","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.949},"GasBuddy":{"standard":3.04}},"terminal":{"wholesale":2.1603,"market":"Rochester, MN","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.94},"Kwik Trip":{"standard":2.949}},"terminal":{"wholesale":2.1298,"market":"Rochester, MN","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.94},"Kwik Trip":{"standard":2.949}},"terminal":{"wholesale":2.1298,"market":"Rochester, MN","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.949}}}
     },
     "55065": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.69}}},
@@ -1405,7 +1430,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.899}},"terminal":{"wholesale":2.1638,"market":"Dubuque, IA","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.899}},"terminal":{"wholesale":2.1458,"market":"Dubuque, IA","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.899}},"terminal":{"wholesale":2.1827,"market":"Dubuque, IA","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.899}},"terminal":{"wholesale":2.1593,"market":"Dubuque, IA","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.899}},"terminal":{"wholesale":2.1593,"market":"Dubuque, IA","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.899}}}
     },
     "55067": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.67}}},
@@ -1450,7 +1476,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.979}},"terminal":{"wholesale":2.2586,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.979}},"terminal":{"wholesale":2.2282,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.979}},"terminal":{"wholesale":2.2594,"market":"Junction City, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.979}},"terminal":{"wholesale":2.215,"market":"Junction City, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.979}},"terminal":{"wholesale":2.215,"market":"Junction City, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.979}}}
     },
     "55069": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.59}}},
@@ -1495,7 +1522,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.899}},"terminal":{"wholesale":2.2586,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.869}},"terminal":{"wholesale":2.2282,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.979}},"terminal":{"wholesale":2.2594,"market":"Junction City, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.839}},"terminal":{"wholesale":2.215,"market":"Junction City, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.839}},"terminal":{"wholesale":2.215,"market":"Junction City, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.839}}}
     },
     "55071": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.47}}},
@@ -1540,7 +1568,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.899}},"terminal":{"wholesale":2.3439,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.899}},"terminal":{"wholesale":2.3272,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.899}},"terminal":{"wholesale":2.3606,"market":"Green Bay, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.899}},"terminal":{"wholesale":2.315,"market":"Green Bay, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.899}},"terminal":{"wholesale":2.315,"market":"Green Bay, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.899}}}
     },
     "55073": {
       "2026-11-17": {"terminal":{"wholesale":2.3449,"market":"Junction City, WI","product":"ULC10"},"quotes":{"GasBuddy":{"standard":3.54},"Kwik Trip":{"standard":3.699}}},
@@ -1584,7 +1613,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.879}},"terminal":{"wholesale":2.2586,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.879}},"terminal":{"wholesale":2.2282,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.879},"GasBuddy":{"standard":3.21}},"terminal":{"wholesale":2.2594,"market":"Junction City, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.87},"Kwik Trip":{"standard":2.859}},"terminal":{"wholesale":2.215,"market":"Junction City, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.87},"Kwik Trip":{"standard":2.859}},"terminal":{"wholesale":2.215,"market":"Junction City, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.859}}}
     },
     "55075": {
       "2026-11-17": {"terminal":{"wholesale":2.3917,"market":"Green Bay, WI","product":"ULC10"},"quotes":{"GasBuddy":{"standard":3.18},"Kwik Trip":{"standard":3.239}}},
@@ -1628,7 +1658,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.799}},"terminal":{"wholesale":2.3439,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.789}},"terminal":{"wholesale":2.3272,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.949}},"terminal":{"wholesale":2.3606,"market":"Green Bay, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.849}},"terminal":{"wholesale":2.315,"market":"Green Bay, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.849}},"terminal":{"wholesale":2.315,"market":"Green Bay, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.849}}}
     },
     "55077": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.69}}},
@@ -1673,7 +1704,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.999},"GasBuddy":{"standard":2.99}},"terminal":{"wholesale":2.2181,"market":"Waupun, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.999}},"terminal":{"wholesale":2.2045,"market":"Waupun, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.999}},"terminal":{"wholesale":2.2332,"market":"Waupun, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.999}},"terminal":{"wholesale":2.178,"market":"Waupun, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.999}},"terminal":{"wholesale":2.178,"market":"Waupun, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.999}}}
     },
     "55078": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.49}}},
@@ -1749,7 +1781,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.799},"7-Eleven":{"standard":2.779},"GasBuddy":{"standard":2.79}},"terminal":{"wholesale":2.1823,"market":"Milwaukee, WI","product":"87RE10"}},
       "2026-12-29": {"quotes":{"GasBuddy":{"standard":2.79,"member":2.79},"Kwik Trip":{"standard":2.779},"7-Eleven":{"standard":2.779}},"terminal":{"wholesale":2.1705,"market":"Milwaukee, WI","product":"87RE10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.779},"7-Eleven":{"standard":2.779},"GasBuddy":{"standard":2.77}},"terminal":{"wholesale":2.1995,"market":"Milwaukee, WI","product":"87RE10"}},
-      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.79,"member":2.79,"cash":2.99},"Kwik Trip":{"standard":2.779},"7-Eleven":{"standard":2.779}},"terminal":{"wholesale":2.1532,"market":"Milwaukee, WI","product":"87RE10"}}
+      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.79,"member":2.79,"cash":2.99},"Kwik Trip":{"standard":2.779},"7-Eleven":{"standard":2.779}},"terminal":{"wholesale":2.1532,"market":"Milwaukee, WI","product":"87RE10"}},
+      "2027-01-01": {"quotes":{"GasBuddy":{"standard":2.77,"cash":2.87,"member":2.79},"Kwik Trip":{"standard":2.779},"7-Eleven":{"standard":2.779}}}
     },
     "55081": {
       "2026-11-17": {"terminal":{"wholesale":2.3449,"market":"Junction City, WI","product":"ULC10"},"quotes":{"Kwik Trip":{"standard":3.599}}},
@@ -1793,7 +1826,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.899}},"terminal":{"wholesale":2.2586,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.899}},"terminal":{"wholesale":2.2282,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.899}},"terminal":{"wholesale":2.2594,"market":"Junction City, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.899}},"terminal":{"wholesale":2.215,"market":"Junction City, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.899}},"terminal":{"wholesale":2.215,"market":"Junction City, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.899}}}
     },
     "55083": {
       "2026-11-17": {"terminal":{"wholesale":2.3917,"market":"Green Bay, WI","product":"ULC10"},"quotes":{"Kwik Trip":{"standard":3.599}}},
@@ -1837,7 +1871,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":3.139}},"terminal":{"wholesale":2.3439,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":3.139}},"terminal":{"wholesale":2.3272,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":3.119}},"terminal":{"wholesale":2.3606,"market":"Green Bay, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":3.119}},"terminal":{"wholesale":2.315,"market":"Green Bay, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":3.119}},"terminal":{"wholesale":2.315,"market":"Green Bay, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":3.099}}}
     },
     "55085": {
       "2026-11-17": {"terminal":{"wholesale":2.3449,"market":"Junction City, WI","product":"ULC10"},"quotes":{"Kwik Trip":{"standard":3.799}}},
@@ -1881,7 +1916,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.999}},"terminal":{"wholesale":2.2586,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.979}},"terminal":{"wholesale":2.2282,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.979}},"terminal":{"wholesale":2.2594,"market":"Junction City, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.969}},"terminal":{"wholesale":2.215,"market":"Junction City, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.969}},"terminal":{"wholesale":2.215,"market":"Junction City, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.959}}}
     },
     "55087": {
       "2026-11-17": {"terminal":{"wholesale":2.3917,"market":"Green Bay, WI","product":"ULC10"},"quotes":{"Kwik Trip":{"standard":3.379}}},
@@ -1925,7 +1961,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.849}},"terminal":{"wholesale":2.3439,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"GasBuddy":{"standard":2.89},"Kwik Trip":{"standard":2.849}},"terminal":{"wholesale":2.3272,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.849},"GasBuddy":{"standard":2.78}},"terminal":{"wholesale":2.3606,"market":"Green Bay, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.78},"Kwik Trip":{"standard":2.789}},"terminal":{"wholesale":2.315,"market":"Green Bay, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.78},"Kwik Trip":{"standard":2.789}},"terminal":{"wholesale":2.315,"market":"Green Bay, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"GasBuddy":{"cash":2.84,"standard":2.78},"Kwik Trip":{"standard":2.789}}}
     },
     "55089": {
       "2026-11-17": {"terminal":{"wholesale":2.2492,"market":"Milwaukee, WI","product":"87RE10"},"quotes":{"Kwik Trip":{"standard":3.699}}},
@@ -1969,7 +2006,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.859},"7-Eleven":{"standard":3.099},"GasBuddy":{"standard":3.25}},"terminal":{"wholesale":2.1823,"market":"Milwaukee, WI","product":"87RE10"}},
       "2026-12-29": {"quotes":{"GasBuddy":{"standard":2.85},"Kwik Trip":{"standard":2.859},"7-Eleven":{"standard":3.099}},"terminal":{"wholesale":2.1705,"market":"Milwaukee, WI","product":"87RE10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.859},"7-Eleven":{"standard":3.099}},"terminal":{"wholesale":2.1995,"market":"Milwaukee, WI","product":"87RE10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.859},"7-Eleven":{"standard":3.099}},"terminal":{"wholesale":2.1532,"market":"Milwaukee, WI","product":"87RE10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.859},"7-Eleven":{"standard":3.099}},"terminal":{"wholesale":2.1532,"market":"Milwaukee, WI","product":"87RE10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.859},"7-Eleven":{"standard":3.099}}}
     },
     "55091": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.49}}},
@@ -2055,7 +2093,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.999}},"terminal":{"wholesale":2.1514,"market":"Minneapolis / St. Paul, MN","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.999}},"terminal":{"wholesale":2.1244,"market":"Minneapolis / St. Paul, MN","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.999}},"terminal":{"wholesale":2.1635,"market":"Minneapolis / St. Paul, MN","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.999}},"terminal":{"wholesale":2.1321,"market":"Minneapolis / St. Paul, MN","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.999}},"terminal":{"wholesale":2.1321,"market":"Minneapolis / St. Paul, MN","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.999}}}
     },
     "55095": {
       "2026-11-17": {"terminal":{"wholesale":2.2316,"market":"Minneapolis / St. Paul, MN","product":"ULC10"},"quotes":{"GasBuddy":{"standard":3.31},"Kwik Trip":{"standard":3.449}}},
@@ -2099,7 +2138,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.859}},"terminal":{"wholesale":2.1514,"market":"Minneapolis / St. Paul, MN","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.839}},"terminal":{"wholesale":2.1244,"market":"Minneapolis / St. Paul, MN","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.839},"GasBuddy":{"standard":2.97}},"terminal":{"wholesale":2.1635,"market":"Minneapolis / St. Paul, MN","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.83},"Kwik Trip":{"standard":2.839}},"terminal":{"wholesale":2.1321,"market":"Minneapolis / St. Paul, MN","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.83},"Kwik Trip":{"standard":2.839}},"terminal":{"wholesale":2.1321,"market":"Minneapolis / St. Paul, MN","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.839}}}
     },
     "55097": {
       "2026-11-17": {"terminal":{"wholesale":2.3449,"market":"Junction City, WI","product":"ULC10"},"quotes":{"GasBuddy":{"standard":3.64},"Kwik Trip":{"standard":3.679}}},
@@ -2143,7 +2183,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.799}},"terminal":{"wholesale":2.2586,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"GasBuddy":{"standard":2.76},"Kwik Trip":{"standard":2.799}},"terminal":{"wholesale":2.2282,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.759},"GasBuddy":{"standard":2.76}},"terminal":{"wholesale":2.2594,"market":"Junction City, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.73},"Kwik Trip":{"standard":2.759}},"terminal":{"wholesale":2.215,"market":"Junction City, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.73},"Kwik Trip":{"standard":2.759}},"terminal":{"wholesale":2.215,"market":"Junction City, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.729}}}
     },
     "55099": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.65}}},
@@ -2188,7 +2229,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":3.039}},"terminal":{"wholesale":2.2195,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.969}},"terminal":{"wholesale":2.1859,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.949}},"terminal":{"wholesale":2.2226,"market":"Chippewa Falls, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.949}},"terminal":{"wholesale":2.1858,"market":"Chippewa Falls, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.949}},"terminal":{"wholesale":2.1858,"market":"Chippewa Falls, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.929}}}
     },
     "55101": {
       "2026-11-17": {"terminal":{"wholesale":2.2492,"market":"Milwaukee, WI","product":"87RE10"},"quotes":{"GasBuddy":{"standard":3.18},"Kwik Trip":{"standard":3.299}}},
@@ -2232,7 +2274,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.779},"7-Eleven":{"standard":2.859},"GasBuddy":{"standard":2.79}},"terminal":{"wholesale":2.1823,"market":"Milwaukee, WI","product":"87RE10"}},
       "2026-12-29": {"quotes":{"GasBuddy":{"standard":2.77},"Kwik Trip":{"standard":2.779},"7-Eleven":{"standard":2.799}},"terminal":{"wholesale":2.1705,"market":"Milwaukee, WI","product":"87RE10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.779},"7-Eleven":{"standard":2.799},"GasBuddy":{"standard":2.78}},"terminal":{"wholesale":2.1995,"market":"Milwaukee, WI","product":"87RE10"}},
-      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.79},"Kwik Trip":{"standard":2.779},"7-Eleven":{"standard":2.799}},"terminal":{"wholesale":2.1532,"market":"Milwaukee, WI","product":"87RE10"}}
+      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.77},"Kwik Trip":{"standard":2.779},"7-Eleven":{"standard":2.799}},"terminal":{"wholesale":2.1532,"market":"Milwaukee, WI","product":"87RE10"}},
+      "2027-01-01": {"quotes":{"GasBuddy":{"standard":2.77},"Kwik Trip":{"standard":2.779},"7-Eleven":{"standard":2.799}}}
     },
     "55103": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.39}}},
@@ -2277,7 +2320,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.999}},"terminal":{"wholesale":2.2028,"market":"Madison, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.999}},"terminal":{"wholesale":2.1902,"market":"Madison, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.999}},"terminal":{"wholesale":2.2185,"market":"Madison, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.99},"Kwik Trip":{"standard":2.999}},"terminal":{"wholesale":2.1713,"market":"Madison, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.99},"Kwik Trip":{"standard":2.999}},"terminal":{"wholesale":2.1713,"market":"Madison, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.999}}}
     },
     "55105": {
       "2026-11-17": {"terminal":{"wholesale":2.3047,"market":"Rockford, IL","product":"ULC10"},"quotes":{"GasBuddy":{"standard":3.19},"Kwik Trip":{"standard":3.199}}},
@@ -2321,7 +2365,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.899},"7-Eleven":{"standard":2.899},"GasBuddy":{"standard":2.89}},"terminal":{"wholesale":2.243,"market":"Rockford, IL","product":"ULC10"}},
       "2026-12-29": {"quotes":{"GasBuddy":{"standard":2.79},"Kwik Trip":{"standard":2.899},"7-Eleven":{"standard":2.899}},"terminal":{"wholesale":2.2263,"market":"Rockford, IL","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.899},"7-Eleven":{"standard":2.899},"GasBuddy":{"standard":2.89}},"terminal":{"wholesale":2.254,"market":"Rockford, IL","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.87},"Kwik Trip":{"standard":2.899},"7-Eleven":{"standard":2.899}},"terminal":{"wholesale":2.2054,"market":"Rockford, IL","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.87},"Kwik Trip":{"standard":2.899},"7-Eleven":{"standard":2.899}},"terminal":{"wholesale":2.2054,"market":"Rockford, IL","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.899},"7-Eleven":{"standard":2.899}}}
     },
     "55107": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.49}}},
@@ -2366,7 +2411,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.949}},"terminal":{"wholesale":2.2195,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.949}},"terminal":{"wholesale":2.1859,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.949}},"terminal":{"wholesale":2.2226,"market":"Chippewa Falls, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.949}},"terminal":{"wholesale":2.1858,"market":"Chippewa Falls, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.949},"GasBuddy":{"standard":2.88}},"terminal":{"wholesale":2.1858,"market":"Chippewa Falls, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"GasBuddy":{"standard":2.94},"Kwik Trip":{"standard":2.949}}}
     },
     "55109": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.65}}},
@@ -2411,7 +2457,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.849}},"terminal":{"wholesale":2.1514,"market":"Minneapolis / St. Paul, MN","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.849}},"terminal":{"wholesale":2.1244,"market":"Minneapolis / St. Paul, MN","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.959}},"terminal":{"wholesale":2.1635,"market":"Minneapolis / St. Paul, MN","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.899}},"terminal":{"wholesale":2.1321,"market":"Minneapolis / St. Paul, MN","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.899}},"terminal":{"wholesale":2.1321,"market":"Minneapolis / St. Paul, MN","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.899}}}
     },
     "55111": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.39}}},
@@ -2456,7 +2503,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.789}},"terminal":{"wholesale":2.2028,"market":"Madison, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.789}},"terminal":{"wholesale":2.1902,"market":"Madison, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.789}},"terminal":{"wholesale":2.2185,"market":"Madison, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.789}},"terminal":{"wholesale":2.1713,"market":"Madison, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.789},"GasBuddy":{"standard":2.78}},"terminal":{"wholesale":2.1713,"market":"Madison, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"GasBuddy":{"standard":2.78},"Kwik Trip":{"standard":2.789}}}
     },
     "55113": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.79}}},
@@ -2543,7 +2591,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.749}},"terminal":{"wholesale":2.3439,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.749}},"terminal":{"wholesale":2.3272,"market":"Green Bay, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.749},"GasBuddy":{"standard":2.74}},"terminal":{"wholesale":2.3606,"market":"Green Bay, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.89},"Kwik Trip":{"standard":2.749}},"terminal":{"wholesale":2.315,"market":"Green Bay, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.89},"Kwik Trip":{"standard":2.749}},"terminal":{"wholesale":2.315,"market":"Green Bay, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.749}}}
     },
     "55117": {
       "2026-11-17": {"terminal":{"wholesale":2.3051,"market":"Waupun, WI","product":"ULC10"},"quotes":{"GasBuddy":{"standard":2.94},"Kwik Trip":{"standard":2.949}}},
@@ -2587,7 +2636,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.749},"GasBuddy":{"standard":2.79}},"terminal":{"wholesale":2.2181,"market":"Waupun, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"GasBuddy":{"standard":2.74},"Kwik Trip":{"standard":2.749}},"terminal":{"wholesale":2.2045,"market":"Waupun, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.749},"GasBuddy":{"standard":2.74}},"terminal":{"wholesale":2.2332,"market":"Waupun, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.74},"Kwik Trip":{"standard":2.749}},"terminal":{"wholesale":2.178,"market":"Waupun, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.74},"Kwik Trip":{"standard":2.749}},"terminal":{"wholesale":2.178,"market":"Waupun, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.749}}}
     },
     "55119": {
       "2026-11-17": {"terminal":{"wholesale":2.2791,"market":"Chippewa Falls, WI","product":"ULC10"}},
@@ -2628,7 +2678,8 @@
       "2026-12-28": {"terminal":{"wholesale":2.2195,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-29": {"terminal":{"wholesale":2.1859,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-30": {"terminal":{"wholesale":2.2226,"market":"Chippewa Falls, WI","product":"ULC10"}},
-      "2026-12-31": {"terminal":{"wholesale":2.1858,"market":"Chippewa Falls, WI","product":"ULC10"}}
+      "2026-12-31": {"terminal":{"wholesale":2.1858,"market":"Chippewa Falls, WI","product":"ULC10"},"quotes":{"GasBuddy":{"standard":2.89}}},
+      "2027-01-01": {"quotes":{"GasBuddy":{"standard":2.89}}}
     },
     "55121": {
       "2026-11-17": {"terminal":{"wholesale":2.2791,"market":"Chippewa Falls, WI","product":"ULC10"},"quotes":{"GasBuddy":{"standard":3.34},"Kwik Trip":{"standard":3.449}}},
@@ -2672,7 +2723,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.949},"7-Eleven":{"standard":2.949}},"terminal":{"wholesale":2.2195,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.949},"7-Eleven":{"standard":2.949}},"terminal":{"wholesale":2.1859,"market":"Chippewa Falls, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.949},"7-Eleven":{"standard":2.949}},"terminal":{"wholesale":2.2226,"market":"Chippewa Falls, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.949},"7-Eleven":{"standard":2.949}},"terminal":{"wholesale":2.1858,"market":"Chippewa Falls, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.949},"7-Eleven":{"standard":2.949}},"terminal":{"wholesale":2.1858,"market":"Chippewa Falls, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.949},"7-Eleven":{"standard":2.949}}}
     },
     "55123": {
       "2026-11-17": {"terminal":{"wholesale":2.2283,"market":"Dubuque, IA","product":"ULC10"},"quotes":{"GasBuddy":{"standard":3.49},"Kwik Trip":{"standard":3.499}}},
@@ -2716,7 +2768,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.859}},"terminal":{"wholesale":2.1638,"market":"Dubuque, IA","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.859}},"terminal":{"wholesale":2.1458,"market":"Dubuque, IA","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.859}},"terminal":{"wholesale":2.1827,"market":"Dubuque, IA","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.859}},"terminal":{"wholesale":2.1593,"market":"Dubuque, IA","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.859}},"terminal":{"wholesale":2.1593,"market":"Dubuque, IA","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"GasBuddy":{"standard":3.04},"Kwik Trip":{"standard":2.859}}}
     },
     "55125": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.79}}},
@@ -2761,7 +2814,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.999}},"terminal":{"wholesale":2.2586,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.979}},"terminal":{"wholesale":2.2282,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.979}},"terminal":{"wholesale":2.2594,"market":"Junction City, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.969}},"terminal":{"wholesale":2.215,"market":"Junction City, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.969}},"terminal":{"wholesale":2.215,"market":"Junction City, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.959}}}
     },
     "55127": {
       "2026-11-16": {"quotes":{"GasBuddy":{"standard":3.39}}},
@@ -2806,7 +2860,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.899},"7-Eleven":{"standard":2.899},"GasBuddy":{"standard":2.89}},"terminal":{"wholesale":2.243,"market":"Rockford, IL","product":"ULC10"}},
       "2026-12-29": {"quotes":{"GasBuddy":{"standard":2.89},"Kwik Trip":{"standard":2.899},"7-Eleven":{"standard":2.899}},"terminal":{"wholesale":2.2263,"market":"Rockford, IL","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.899},"7-Eleven":{"standard":2.899}},"terminal":{"wholesale":2.254,"market":"Rockford, IL","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.899},"7-Eleven":{"standard":2.899}},"terminal":{"wholesale":2.2054,"market":"Rockford, IL","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.899},"7-Eleven":{"standard":2.899}},"terminal":{"wholesale":2.2054,"market":"Rockford, IL","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.899},"7-Eleven":{"standard":2.899}}}
     },
     "55129": {
       "2026-11-17": {"terminal":{"wholesale":2.2842,"market":"Superior, WI","product":"ULC10"},"quotes":{"Kwik Trip":{"standard":3.599}}},
@@ -2850,7 +2905,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":3.059}},"terminal":{"wholesale":2.2158,"market":"Superior, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":3.029}},"terminal":{"wholesale":2.1839,"market":"Superior, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":3.029},"GasBuddy":{"standard":3.02}},"terminal":{"wholesale":2.222,"market":"Superior, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.99},"Kwik Trip":{"standard":3.029}},"terminal":{"wholesale":2.1919,"market":"Superior, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.99},"Kwik Trip":{"standard":3.029}},"terminal":{"wholesale":2.1919,"market":"Superior, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":3.029}}}
     },
     "55131": {
       "2026-11-17": {"terminal":{"wholesale":2.2492,"market":"Milwaukee, WI","product":"87RE10"},"quotes":{"Kwik Trip":{"standard":3.399}}},
@@ -2894,7 +2950,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.759},"7-Eleven":{"standard":2.899},"GasBuddy":{"standard":2.89}},"terminal":{"wholesale":2.1823,"market":"Milwaukee, WI","product":"87RE10"}},
       "2026-12-29": {"quotes":{"GasBuddy":{"standard":2.75},"Kwik Trip":{"standard":2.739},"7-Eleven":{"standard":2.859}},"terminal":{"wholesale":2.1705,"market":"Milwaukee, WI","product":"87RE10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.899},"7-Eleven":{"standard":2.859}},"terminal":{"wholesale":2.1995,"market":"Milwaukee, WI","product":"87RE10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.879},"7-Eleven":{"standard":2.859}},"terminal":{"wholesale":2.1532,"market":"Milwaukee, WI","product":"87RE10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.879},"7-Eleven":{"standard":2.859}},"terminal":{"wholesale":2.1532,"market":"Milwaukee, WI","product":"87RE10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.879},"7-Eleven":{"standard":2.859}}}
     },
     "55133": {
       "2026-11-17": {"terminal":{"wholesale":2.2492,"market":"Milwaukee, WI","product":"87RE10"},"quotes":{"Kwik Trip":{"standard":3.239}}},
@@ -2938,7 +2995,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.699},"7-Eleven":{"standard":2.719},"GasBuddy":{"standard":2.88}},"terminal":{"wholesale":2.1823,"market":"Milwaukee, WI","product":"87RE10"}},
       "2026-12-29": {"quotes":{"GasBuddy":{"standard":2.85},"Kwik Trip":{"standard":2.739},"7-Eleven":{"standard":2.719}},"terminal":{"wholesale":2.1705,"market":"Milwaukee, WI","product":"87RE10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.719},"7-Eleven":{"standard":2.739}},"terminal":{"wholesale":2.1995,"market":"Milwaukee, WI","product":"87RE10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.719},"7-Eleven":{"standard":2.739}},"terminal":{"wholesale":2.1532,"market":"Milwaukee, WI","product":"87RE10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.719},"7-Eleven":{"standard":2.739}},"terminal":{"wholesale":2.1532,"market":"Milwaukee, WI","product":"87RE10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.739},"7-Eleven":{"standard":2.739}}}
     },
     "55135": {
       "2026-11-17": {"terminal":{"wholesale":2.3449,"market":"Junction City, WI","product":"ULC10"},"quotes":{"Kwik Trip":{"standard":3.499}}},
@@ -2982,7 +3040,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.899}},"terminal":{"wholesale":2.2586,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.899}},"terminal":{"wholesale":2.2282,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.879}},"terminal":{"wholesale":2.2594,"market":"Junction City, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.879}},"terminal":{"wholesale":2.215,"market":"Junction City, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.879}},"terminal":{"wholesale":2.215,"market":"Junction City, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.879}}}
     },
     "55137": {
       "2026-11-17": {"terminal":{"wholesale":2.3051,"market":"Waupun, WI","product":"ULC10"},"quotes":{"Kwik Trip":{"standard":3.689}}},
@@ -3026,7 +3085,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.999},"GasBuddy":{"standard":2.99}},"terminal":{"wholesale":2.2181,"market":"Waupun, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"GasBuddy":{"standard":2.99},"Kwik Trip":{"standard":2.879}},"terminal":{"wholesale":2.2045,"market":"Waupun, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.879}},"terminal":{"wholesale":2.2332,"market":"Waupun, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.879}},"terminal":{"wholesale":2.178,"market":"Waupun, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"Kwik Trip":{"standard":2.879}},"terminal":{"wholesale":2.178,"market":"Waupun, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.879}}}
     },
     "55139": {
       "2026-11-17": {"terminal":{"wholesale":2.3051,"market":"Waupun, WI","product":"ULC10"},"quotes":{"Kwik Trip":{"standard":3.399}}},
@@ -3070,7 +3130,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.849}},"terminal":{"wholesale":2.2181,"market":"Waupun, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.849}},"terminal":{"wholesale":2.2045,"market":"Waupun, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.939},"GasBuddy":{"standard":2.93}},"terminal":{"wholesale":2.2332,"market":"Waupun, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.93},"Kwik Trip":{"standard":2.849}},"terminal":{"wholesale":2.178,"market":"Waupun, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.93},"Kwik Trip":{"standard":2.849}},"terminal":{"wholesale":2.178,"market":"Waupun, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"GasBuddy":{"standard":2.84},"Kwik Trip":{"standard":2.849}}}
     },
     "55141": {
       "2026-11-17": {"terminal":{"wholesale":2.3449,"market":"Junction City, WI","product":"ULC10"},"quotes":{"Kwik Trip":{"standard":3.649}}},
@@ -3114,7 +3175,8 @@
       "2026-12-28": {"quotes":{"Kwik Trip":{"standard":2.689}},"terminal":{"wholesale":2.2586,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-29": {"quotes":{"Kwik Trip":{"standard":2.689}},"terminal":{"wholesale":2.2282,"market":"Junction City, WI","product":"ULC10"}},
       "2026-12-30": {"quotes":{"Kwik Trip":{"standard":2.689},"GasBuddy":{"standard":2.72}},"terminal":{"wholesale":2.2594,"market":"Junction City, WI","product":"ULC10"}},
-      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.63},"Kwik Trip":{"standard":2.659}},"terminal":{"wholesale":2.215,"market":"Junction City, WI","product":"ULC10"}}
+      "2026-12-31": {"quotes":{"GasBuddy":{"standard":2.63},"Kwik Trip":{"standard":2.659}},"terminal":{"wholesale":2.215,"market":"Junction City, WI","product":"ULC10"}},
+      "2027-01-01": {"quotes":{"Kwik Trip":{"standard":2.659}}}
     }
   }
 }
